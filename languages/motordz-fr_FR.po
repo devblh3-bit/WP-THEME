@@ -1,0 +1,1221 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: MotorDZ Theme 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-18 01:00+0000\n"
+"PO-Revision-Date: 2026-07-18 02:05+0000\n"
+"Last-Translator: MotorDZ Complete i18n Engine\n"
+"Language-Team: French <fr@motordz.com>\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Engine Not Found"
+msgstr "Moteur Introuvable"
+
+msgid "The page you are looking for has been moved or is no longer available. Search for your engine directly or return home."
+msgstr "La page que vous recherchez a été déplacée ou n'est plus disponible. Recherchez directement votre moteur ou retournez à l'accueil."
+
+msgid "Back to Home"
+msgstr "Retour à l'Accueil"
+
+msgid "Browse Engines"
+msgstr "Parcourir les Moteurs"
+
+msgid "Archive"
+msgstr "Archives"
+
+msgid "No posts found in this archive."
+msgstr "Aucun article trouvé dans cette archive."
+
+msgid "%1$s at %2$s"
+msgstr "%1$s à %2$s"
+
+msgid "Your comment is awaiting moderation."
+msgstr "Votre commentaire est en attente de modération."
+
+msgid "Reply"
+msgstr "Répondre"
+
+msgid "Older Comments"
+msgstr "Anciens Commentaires"
+
+msgid "Newer Comments"
+msgstr "Nouveaux Commentaires"
+
+msgid "Comments are closed."
+msgstr "Les commentaires sont fermés."
+
+msgid "Leave a Comment"
+msgstr "Laissez un Commentaire"
+
+msgid "Post Comment"
+msgstr "Publier le Commentaire"
+
+msgid "Your Comment"
+msgstr "Votre Commentaire"
+
+msgid "Privacy Policy"
+msgstr "Politique de Confidentialité"
+
+msgid "Terms & Conditions"
+msgstr "Termes & Conditions"
+
+msgid "Return Policy"
+msgstr "Politique de Retour"
+
+msgid "Warranty"
+msgstr "Garantie"
+
+msgid "Algeria's #1 store for complete plug-and-play automotive engines. Tested & guaranteed engines for over 200 car models with dedicated pallet shipping across 58 wilayas."
+msgstr "Le magasin N°1 en Algérie pour les moteurs complets prêts à l'emploi. Moteurs testés et garantis pour plus de 200 modèles avec expédition sur palette sur les 58 wilayas."
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "Quick Links"
+msgstr "Liens Rapides"
+
+msgid "Footer Menu"
+msgstr "Menu Pied de Page"
+
+msgid "Home"
+msgstr "Accueil"
+
+msgid "All Engines"
+msgstr "Tous Les Moteurs"
+
+msgid "Engine Types"
+msgstr "Types de Moteurs"
+
+msgid "How It Works"
+msgstr "Comment Ça Marche"
+
+msgid "Contact Us"
+msgstr "Contactez-Nous"
+
+msgid "Help & Support"
+msgstr "Aide & Support"
+
+msgid "© %s MotorDZ — All rights reserved. Complete engines only."
+msgstr "© %s MotorDZ — Tous droits réservés. Moteurs complets uniquement."
+
+msgid "Cash On Delivery"
+msgstr "Paiement à la Livraison"
+
+msgid "Bank Transfer"
+msgstr "Virement Bancaire"
+
+msgid "View Cart"
+msgstr "Voir le Panier"
+
+msgid "Close"
+msgstr "Fermer"
+
+msgid "Shop"
+msgstr "Boutique"
+
+msgid "Default sorting"
+msgstr "Tri par défaut"
+
+msgid "Sort by popularity"
+msgstr "Tri par popularité"
+
+msgid "Sort by average rating"
+msgstr "Tri par note moyenne"
+
+msgid "Sort by latest"
+msgstr "Tri par du plus récent au plus ancien"
+
+msgid "Sort by price: low to high"
+msgstr "Tri par prix : croissant"
+
+msgid "Sort by price: high to low"
+msgstr "Tri par prix : décroissant"
+
+msgid "Primary Menu"
+msgstr "Menu Principal"
+
+msgid "Engine added to cart"
+msgstr "Moteur ajouté au panier"
+
+msgid "An error occurred, please try again"
+msgstr "Une erreur s'est produite, veuillez réessayer"
+
+msgid "Sending..."
+msgstr "Envoi en cours..."
+
+msgid "Your inquiry has been sent! We will contact you shortly."
+msgstr "Votre demande a été envoyée ! Nous vous contacterons sous peu."
+
+msgid "Switch to Light Mode"
+msgstr "Passer au Mode Clair"
+
+msgid "Switch to Dark Mode"
+msgstr "Passer au Mode Sombre"
+
+msgid "Shop Filters"
+msgstr "Filtres Boutique"
+
+msgid "Widget area appearing alongside engine listings in the shop."
+msgstr "Zone de widget apparaissant à côté des moteurs dans la boutique."
+
+msgid "Footer Column 1"
+msgstr "Colonne 1 Pied de Page"
+
+msgid "First column in footer."
+msgstr "Première colonne dans le pied de page."
+
+msgid "Footer Column 2"
+msgstr "Colonne 2 Pied de Page"
+
+msgid "Second column in footer."
+msgstr "Deuxième colonne dans le pied de page."
+
+msgid "Engines"
+msgstr "Moteurs"
+
+msgid "Categories"
+msgstr "Catégories"
+
+msgid "Add to Cart"
+msgstr "Ajouter au Panier"
+
+msgid "SALE"
+msgstr "PROMO"
+
+msgid "Quantity"
+msgstr "Quantité"
+
+msgid "Instant Shipping Available"
+msgstr "Expédition Immédiate Disponible"
+
+msgid "Currently Out of Stock"
+msgstr "Actuellement en Rupture de Stock"
+
+msgid "Related Engines"
+msgstr "Moteurs Similaires"
+
+msgid "Place Order"
+msgstr "Commander"
+
+msgid "Showing %d engines"
+msgstr "Affichage de %d moteurs"
+
+msgid "No matching engines found"
+msgstr "Aucun moteur correspondant trouvé"
+
+msgid "Store is not active"
+msgstr "La boutique n'est pas active"
+
+msgid "Invalid engine"
+msgstr "Moteur invalide"
+
+msgid "This engine is currently out of stock"
+msgstr "Ce moteur est actuellement en rupture de stock"
+
+msgid "Could not add engine to cart"
+msgstr "Impossible d'ajouter le moteur au panier"
+
+msgid "— Select your Wilaya —"
+msgstr "— Sélectionnez votre Wilaya —"
+
+msgid "Wilaya"
+msgstr "Wilaya"
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid "Municipality, Neighborhood, Street, House No..."
+msgstr "Commune, Quartier, Rue, N° de Maison..."
+
+msgid "Please select your Wilaya."
+msgstr "Veuillez sélectionner votre Wilaya."
+
+msgid "State / Wilaya"
+msgstr "État / Wilaya"
+
+msgid "Order Confirmed — Reference #%s"
+msgstr "Commande Confirmée — Référence #%s"
+
+msgid "MotorDZ:"
+msgstr "MotorDZ :"
+
+msgid "This engine does not have a featured image. Adding a photo is strongly recommended before publishing for best presentation in the store."
+msgstr "Ce moteur n'a pas d'image mise en avant. L'ajout d'une photo est fortement recommandé."
+
+msgid "Full Name"
+msgstr "Nom Complet"
+
+msgid "First and Last Name..."
+msgstr "Nom et Prénom..."
+
+msgid "Select your Wilaya — 58 Wilayas"
+msgstr "Sélectionnez votre Wilaya — 58 Wilayas"
+
+msgid "City / Commune"
+msgstr "Ville / Commune"
+
+msgid "City name..."
+msgstr "Nom de la ville..."
+
+msgid "Street Address / District"
+msgstr "Adresse / Quartier"
+
+msgid "Street name, district, or landmark..."
+msgstr "Nom de rue, quartier..."
+
+msgid "Phone Number"
+msgstr "Numéro de Téléphone"
+
+msgid "06XX XX XX XX or 07XX XX XX XX"
+msgstr "06XX XX XX XX ou 07XX XX XX XX"
+
+msgid "Free Express Shipping (58 Wilayas)"
+msgstr "Livraison Express Gratuite (58 Wilayas)"
+
+msgid "Your personal data will be used to process your order and coordinate engine shipping in accordance with our privacy policy."
+msgstr "Vos données personnelles seront utilisées pour traiter votre commande et coordonner l'expédition conformément à notre politique de confidentialité."
+
+msgid "Skip to content"
+msgstr "Aller au contenu"
+
+msgid "Toggle Theme"
+msgstr "Basculer le Thème"
+
+msgid "Toggle light/dark mode"
+msgstr "Basculer le mode clair/sombre"
+
+msgid "Search"
+msgstr "Rechercher"
+
+msgid "Cart"
+msgstr "Panier"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Mobile Menu"
+msgstr "Menu Mobile"
+
+msgid "Close Search"
+msgstr "Fermer la Recherche"
+
+msgid "MotorDZ — Appearance"
+msgstr "MotorDZ — Apparence"
+
+msgid "Default Theme"
+msgstr "Thème par Défaut"
+
+msgid "Dark (Default)"
+msgstr "Sombre (Défaut)"
+
+msgid "Light"
+msgstr "Clair"
+
+msgid "Shown to new visitors before they make a selection. Can always be toggled using the sun/moon icon in top bar."
+msgstr "Affiché aux nouveaux visiteurs. Peut toujours être basculé à l'aide de l'icône soleil/lune."
+
+msgid "MotorDZ — Hero Banner"
+msgstr "MotorDZ — Bannière Héros"
+
+msgid "Hero Badge"
+msgstr "Badge Héros"
+
+msgid "Hero Title"
+msgstr "Titre Héros"
+
+msgid "Complete Engines"
+msgstr "Moteurs Complets"
+
+msgid "Ready to Mount"
+msgstr "Prêts à Installer"
+
+msgid "Hero Subtitle"
+msgstr "Sous-titre Héros"
+
+msgid "Stat: Engines Available"
+msgstr "Stat : Moteurs Disponibles"
+
+msgid "Stat: Car Models"
+msgstr "Stat : Modèles de Voitures"
+
+msgid "Stat: Engine Brands"
+msgstr "Stat : Marques de Moteurs"
+
+msgid "Stat: Warranty"
+msgstr "Stat : Garantie"
+
+msgid "MotorDZ — Contact Details"
+msgstr "MotorDZ — Coordonnées"
+
+msgid "Phone"
+msgstr "Téléphone"
+
+msgid "Email Address"
+msgstr "Adresse Email"
+
+msgid "Working Hours"
+msgstr "Heures de Travail"
+
+msgid "WhatsApp (URL)"
+msgstr "WhatsApp (URL)"
+
+msgid "Facebook (URL)"
+msgstr "Facebook (URL)"
+
+msgid "Instagram (URL)"
+msgstr "Instagram (URL)"
+
+msgid "TikTok (URL)"
+msgstr "TikTok (URL)"
+
+msgid "YouTube (URL)"
+msgstr "YouTube (URL)"
+
+msgid "CF7 Form Shortcode (leave empty for built-in form)"
+msgstr "Shortcode CF7 (laisser vide pour le formulaire intégré)"
+
+msgid "Example: [contact-form-7 id=\"123\" title=\"Engine Inquiry\"]"
+msgstr "Exemple : [contact-form-7 id=\"123\" title=\"Demande Moteur\"]"
+
+msgid "MotorDZ — Shipping"
+msgstr "MotorDZ — Expédition"
+
+msgid "Free Shipping Threshold (DZD)"
+msgstr "Seuil Livraison Gratuite (DZD)"
+
+msgid "Shipping Note"
+msgstr "Note d'Expédition"
+
+msgid "Engines Shipped Monthly"
+msgstr "Moteurs Expédiés Mensuellement"
+
+msgid "Shipping Section Image"
+msgstr "Image Section Expédition"
+
+msgid "MotorDZ — Warranty"
+msgstr "MotorDZ — Garantie"
+
+msgid "Warranty Text"
+msgstr "Texte de Garantie"
+
+msgid "Warranty Tiers"
+msgstr "Niveaux de Garantie"
+
+msgid "One tier per line formatted as: Months | Name | Description"
+msgstr "Un niveau par ligne : Mois | Nom | Description"
+
+msgid "MotorDZ — Legal Pages"
+msgstr "MotorDZ — Pages Légales"
+
+msgid "Privacy Policy Page"
+msgstr "Page Politique de Confidentialité"
+
+msgid "Terms & Conditions Page"
+msgstr "Page Termes & Conditions"
+
+msgid "Return Policy Page"
+msgstr "Page Politique de Retour"
+
+msgid "Warranty Page"
+msgstr "Page Garantie"
+
+msgid "Engine Displacement"
+msgstr "Cylindrée du Moteur"
+
+msgid "e.g., 1.5L"
+msgstr "ex., 1.5L"
+
+msgid "Horsepower"
+msgstr "Chevaux-Vapeur"
+
+msgid "HP"
+msgstr "CV"
+
+msgid "Torque"
+msgstr "Couple"
+
+msgid "e.g., 240 Nm"
+msgstr "ex., 240 Nm"
+
+msgid "Fuel Type"
+msgstr "Type de Carburant"
+
+msgid "Engine Code"
+msgstr "Code Moteur"
+
+msgid "e.g., K9K"
+msgstr "ex., K9K"
+
+msgid "Compatibility (Car Models)"
+msgstr "Compatibilité (Modèles)"
+
+msgid "One car model per line or separated by commas."
+msgstr "Un modèle par ligne ou séparés par des virgules."
+
+msgid "Warranty Duration (Months)"
+msgstr "Durée de Garantie (Mois)"
+
+msgid "Weight (kg)"
+msgstr "Poids (kg)"
+
+msgid "Engine weight in kilograms (for shipping)."
+msgstr "Poids en kilogrammes (pour expédition)."
+
+msgid "Engine Condition"
+msgstr "État du Moteur"
+
+msgid "Block Type"
+msgstr "Type de Bloc"
+
+msgid "Cylinders"
+msgstr "Cylindres"
+
+msgid "e.g., 4"
+msgstr "ex., 4"
+
+msgid "Valves"
+msgstr "Soupapes"
+
+msgid "e.g., 16"
+msgstr "ex., 16"
+
+msgid "Injection System"
+msgstr "Système d'Injection"
+
+msgid "Engine Technical Specifications"
+msgstr "Spécifications Techniques du Moteur"
+
+msgid "— Select —"
+msgstr "— Sélectionner —"
+
+msgid "%s Months"
+msgstr "%s Mois"
+
+msgid "%s HP"
+msgstr "%s CV"
+
+msgid "%s kg"
+msgstr "%s kg"
+
+msgid "MotorDZ: Brand Filter"
+msgstr "MotorDZ : Filtre Marque"
+
+msgid "Filter engines by brand"
+msgstr "Filtrer les moteurs par marque"
+
+msgid "Brand"
+msgstr "Marque"
+
+msgid "Title:"
+msgstr "Titre :"
+
+msgid "MotorDZ: Fuel Type Filter"
+msgstr "MotorDZ : Filtre Carburant"
+
+msgid "Filter engines by fuel type"
+msgstr "Filtrer les moteurs par carburant"
+
+msgid "MotorDZ: Price Filter"
+msgstr "MotorDZ : Filtre Prix"
+
+msgid "Filter engines by price range"
+msgstr "Filtrer par fourchette de prix"
+
+msgid "Price Range"
+msgstr "Fourchette de Prix"
+
+msgid "From"
+msgstr "De"
+
+msgid "To"
+msgstr "À"
+
+msgid "DZD"
+msgstr "DZD"
+
+msgid "MotorDZ: Engine Condition Filter"
+msgstr "MotorDZ : Filtre État"
+
+msgid "Filter engines by condition"
+msgstr "Filtrer par état"
+
+msgid "MotorDZ: Warranty Filter"
+msgstr "MotorDZ : Filtre Garantie"
+
+msgid "Filter engines by warranty duration"
+msgstr "Filtrer par durée de garantie"
+
+msgid "Warranty Period"
+msgstr "Période de Garantie"
+
+msgid "Basic — 6 Months"
+msgstr "Basique — 6 Mois"
+
+msgid "Standard — 12 Months"
+msgstr "Standard — 12 Mois"
+
+msgid "Excellent — 18 Months"
+msgstr "Excellent — 18 Mois"
+
+msgid "Premium — 24 Months"
+msgstr "Premium — 24 Mois"
+
+msgid "Apply Filters"
+msgstr "Appliquer les Filtres"
+
+msgid "Reset Filters"
+msgstr "Réinitialiser"
+
+msgid "Displaying engines requires WooCommerce."
+msgstr "L'affichage nécessite WooCommerce."
+
+msgid "No engines available to display at this time."
+msgstr "Aucun moteur disponible pour le moment."
+
+msgid "Petrol Engines"
+msgstr "Moteurs Essence"
+
+msgid "+180 Engines"
+msgstr "+180 Moteurs"
+
+msgid "Diesel Engines"
+msgstr "Moteurs Diesel"
+
+msgid "+220 Engines"
+msgstr "+220 Moteurs"
+
+msgid "Hybrid Engines"
+msgstr "Moteurs Hybrides"
+
+msgid "+45 Engines"
+msgstr "+45 Moteurs"
+
+msgid "Turbo Engines"
+msgstr "Moteurs Turbo"
+
+msgid "+90 Engines"
+msgstr "+90 Moteurs"
+
+msgid "Passenger Car Engines"
+msgstr "Moteurs de Tourisme"
+
+msgid "+300 Engines"
+msgstr "+300 Moteurs"
+
+msgid "Truck Engines"
+msgstr "Moteurs de Camion"
+
+msgid "+80 Engines"
+msgstr "+80 Moteurs"
+
+msgid "Heavy Machinery Engines"
+msgstr "Moteurs de Machinerie"
+
+msgid "+35 Engines"
+msgstr "+35 Moteurs"
+
+msgid "Agricultural Engines"
+msgstr "Moteurs Agricoles"
+
+msgid "+20 Engines"
+msgstr "+20 Moteurs"
+
+msgid "Find Your Engine"
+msgstr "Trouvez Votre Moteur"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Car Model"
+msgstr "Modèle de Voiture"
+
+msgid "e.g., Renault Symbol 2015"
+msgstr "ex., Renault Symbol 2015"
+
+msgid "Engine Code (Optional)"
+msgstr "Code Moteur (Optionnel)"
+
+msgid "Approximate Budget"
+msgstr "Budget Approximatif"
+
+msgid "Under 150,000 DZD"
+msgstr "Moins de 150,000 DZD"
+
+msgid "150,000 - 250,000 DZD"
+msgstr "150,000 - 250,000 DZD"
+
+msgid "250,000 - 400,000 DZD"
+msgstr "250,000 - 400,000 DZD"
+
+msgid "Over 400,000 DZD"
+msgstr "Plus de 400,000 DZD"
+
+msgid "Additional Details"
+msgstr "Détails Supplémentaires"
+
+msgid "Send Inquiry"
+msgstr "Envoyer la Demande"
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "Latest Articles"
+msgstr "Derniers Articles"
+
+msgid "No articles found"
+msgstr "Aucun article trouvé"
+
+msgid "No content has been published yet. Browse our complete engines in the shop."
+msgstr "Aucun contenu publié. Parcourez nos moteurs dans la boutique."
+
+msgid "Engine Cart"
+msgstr "Panier Moteurs"
+
+msgid "Shopping Cart"
+msgstr "Panier d'Achat"
+
+msgid "Review your selected engines and proceed to checkout quickly and securely"
+msgstr "Révisez vos moteurs et passez à la caisse rapidement et en toute sécurité"
+
+msgid "Order Checkout"
+msgstr "Finalisation Commande"
+
+msgid "Shipping & Payment Details"
+msgstr "Détails d'Expédition et Paiement"
+
+msgid "Enter your details to have your complete plug-and-play engine delivered directly to your door with guaranteed quality"
+msgstr "Entrez vos détails pour recevoir votre moteur complet directement à votre porte"
+
+msgid "Fully Tested & Inspected Engines"
+msgstr "Moteurs Entièrement Testés et Inspectés"
+
+msgid "Pallet Freight Shipping across 58 Wilayas"
+msgstr "Expédition sur Palette à travers 58 Wilayas"
+
+msgid "Cash on Delivery upon Engine Inspection"
+msgstr "Paiement à la Livraison après Inspection"
+
+msgid "Pages:"
+msgstr "Pages :"
+
+msgid "Search Results"
+msgstr "Résultats de Recherche"
+
+msgid "Results for: <span class=\"text-gradient-brand\">%s</span>"
+msgstr "Résultats pour : <span class=\"text-gradient-brand\">%s</span>"
+
+msgid "No results found"
+msgstr "Aucun résultat trouvé"
+
+msgid "Try searching by engine code or car model, or browse all engines."
+msgstr "Essayez de rechercher par code moteur ou modèle, ou parcourez tous les moteurs."
+
+msgid "Browse All Engines"
+msgstr "Parcourir Tous Les Moteurs"
+
+msgid "Search for engine"
+msgstr "Rechercher un moteur"
+
+msgid "Search engine: code, brand, or car model…"
+msgstr "Rechercher : code, marque, ou modèle..."
+
+msgid "Engine Filters"
+msgstr "Filtres Moteurs"
+
+msgid "%1$s • By %2$s"
+msgstr "%1$s • Par %2$s"
+
+msgid "Previous"
+msgstr "Précédent"
+
+msgid "Next"
+msgstr "Suivant"
+
+msgid "Engine Brands"
+msgstr "Marques de Moteurs"
+
+msgid "Can't Find Your Engine?"
+msgstr "Vous Ne Trouvez Pas Votre Moteur ?"
+
+msgid "We Will Find It"
+msgstr "Nous Le Trouverons"
+
+msgid "Send us your car model and engine code, and our technical team will contact you with the best available complete engine match and pricing."
+msgstr "Envoyez-nous le modèle et le code moteur, et notre équipe vous contactera avec le meilleur moteur."
+
+msgid "Your engine inquiry has been sent successfully! Our team will contact you shortly."
+msgstr "Votre demande a été envoyée ! Notre équipe vous contactera sous peu."
+
+msgid "Please fill in all required fields (Name, Phone, Car Model)."
+msgstr "Veuillez remplir tous les champs obligatoires (Nom, Téléphone, Modèle)."
+
+msgid "Could not send inquiry. Please try again or contact us directly."
+msgstr "Impossible d'envoyer. Veuillez réessayer ou nous contacter."
+
+msgid "Describe your current engine issue or any notes to help us find the perfect match..."
+msgstr "Décrivez le problème de votre moteur ou ajoutez des notes pour nous aider..."
+
+msgid "Send Engine Inquiry"
+msgstr "Envoyer la Demande"
+
+msgid "Browse By"
+msgstr "Parcourir Par"
+
+msgid "Category"
+msgstr "Catégorie"
+
+msgid "Select your engine category — petrol or diesel, passenger car or commercial vehicle — and explore all complete in-stock options."
+msgstr "Sélectionnez votre catégorie — essence ou diesel, voiture ou utilitaire — et explorez les options en stock."
+
+msgid "Most Requested"
+msgstr "Les Plus Demandés"
+
+msgid "Featured"
+msgstr "Mis en Avant"
+
+msgid "View All Engines"
+msgstr "Voir Tous Les Moteurs"
+
+msgid "Add to Favorites"
+msgstr "Ajouter aux Favoris"
+
+msgid "Fits:"
+msgstr "Compatible avec :"
+
+msgid "Order Now"
+msgstr "Commander"
+
+msgid "Over 500 engines available for immediate delivery"
+msgstr "Plus de 500 moteurs disponibles pour livraison immédiate"
+
+msgid "Factory-grade complete engines — tested, compression-checked & guaranteed. From Renault to Peugeot, Hyundai to Volkswagen, covering over 200 car models."
+msgstr "Moteurs complets de qualité usine — testés et garantis. De Renault à Peugeot, Hyundai à Volkswagen."
+
+msgid "Engines Available"
+msgstr "Moteurs Disponibles"
+
+msgid "Car Models Covered"
+msgstr "Modèles de Voitures Couverts"
+
+msgid "Search engine code (K9K) or car model..."
+msgstr "Rechercher un code moteur (K9K) ou un modèle..."
+
+msgid "Search Engine"
+msgstr "Rechercher Moteur"
+
+msgid "Live Inspection"
+msgstr "Inspection en Direct"
+
+msgid "Compression:"
+msgstr "Compression :"
+
+msgid "Pre-shipment Engine Test"
+msgstr "Test du Moteur Avant Expédition"
+
+msgid "Select Your Engine"
+msgstr "Sélectionnez Votre Moteur"
+
+msgid "Tell us your car model or engine code and we will match the exact complete engine."
+msgstr "Indiquez votre modèle ou code moteur et nous trouverons le moteur exact."
+
+msgid "Confirm Order"
+msgstr "Confirmez La Commande"
+
+msgid "Review specs and price, then confirm your order — Cash on delivery available."
+msgstr "Vérifiez les spécifications et le prix, puis confirmez votre commande — Paiement à la livraison disponible."
+
+msgid "Inspect & Package"
+msgstr "Inspection & Emballage"
+
+msgid "We perform a full compression and rotation test, then secure the engine on a wooden pallet."
+msgstr "Nous effectuons un test de compression, puis fixons le moteur sur une palette."
+
+msgid "Doorstep Delivery"
+msgstr "Livraison À Domicile"
+
+msgid "Safe pallet shipping directly to your wilaya within 3 to 7 days, plug-and-play ready."
+msgstr "Expédition sécurisée dans votre wilaya sous 3 à 7 jours, prêt à installer."
+
+msgid "How To Order"
+msgstr "Comment Commander"
+
+msgid "Simple 4-Step Process"
+msgstr "Processus Simple en 4 Étapes"
+
+msgid "From selecting your engine to doorstep delivery — 4 clear steps."
+msgstr "De la sélection du moteur à la livraison — 4 étapes claires."
+
+msgid "Palletized shipping to all wilayas — delivery within 3 to 7 days"
+msgstr "Expédition sur palette vers toutes les wilayas — livraison sous 3 à 7 jours"
+
+msgid "Wooden Pallet Packaging"
+msgstr "Emballage sur Palette en Bois"
+
+msgid "Every engine is mounted on a pallet and tightly shrink-wrapped to support heavy weight (80–300 kg) during transit."
+msgstr "Chaque moteur est fixé sur une palette et emballé pour supporter le poids (80–300 kg) pendant le transport."
+
+msgid "Nationwide Freight Delivery"
+msgstr "Livraison Nationale de Fret"
+
+msgid "All 58 wilayas covered with a reliable heavy freight logistics network from warehouse directly to your workshop."
+msgstr "Toutes les 58 wilayas sont couvertes par un réseau logistique fiable directement à votre atelier."
+
+msgid "Insured Transit"
+msgstr "Transport Assuré"
+
+msgid "Engines are fully insured throughout transit — any transport damage is 100% covered by us."
+msgstr "Les moteurs sont entièrement assurés — tout dommage est couvert à 100% par nous."
+
+msgid "Shipping & Delivery"
+msgstr "Expédition & Livraison"
+
+msgid "Specialized Freight"
+msgstr "Fret Spécialisé"
+
+msgid "For Heavy Engines"
+msgstr "Pour Moteurs Lourds"
+
+msgid "Free Shipping Threshold"
+msgstr "Seuil de Livraison Gratuite"
+
+msgid "Shipped Monthly"
+msgstr "Expédiés Mensuellement"
+
+msgid "Palletized Engine Shipping"
+msgstr "Expédition de Moteurs sur Palette"
+
+msgid "Heavy Freight To All Wilayas"
+msgstr "Fret Lourd vers Toutes Les Wilayas"
+
+msgid "Car Owner"
+msgstr "Propriétaire de Voiture"
+
+msgid "Algiers"
+msgstr "Alger"
+
+msgid "The Renault K9K engine arrived packaged on a pallet in excellent condition. The workshop installed it without any issue, and it is still running like new 8 months later. Highly recommended."
+msgstr "Le moteur Renault K9K est arrivé emballé sur palette en excellent état. L'atelier l'a installé sans problème, et il tourne comme neuf 8 mois plus tard. Fortement recommandé."
+
+msgid "Master Mechanic"
+msgstr "Mécanicien Expert"
+
+msgid "Oran"
+msgstr "Oran"
+
+msgid "We have been buying engines from them for our customers for a year. The pre-shipping inspection is real — every engine comes with a compression report. That is what sets them apart."
+msgstr "Nous achetons des moteurs chez eux depuis un an. L'inspection avant expédition est réelle — chaque moteur vient avec un rapport de compression."
+
+msgid "Garage Owner"
+msgstr "Propriétaire de Garage"
+
+msgid "Constantine"
+msgstr "Constantine"
+
+msgid "A complete engine at a reasonable price with a 24-month warranty. Delivery took 5 days to Constantine and was well-organized. A smooth purchasing experience."
+msgstr "Un moteur complet à un prix raisonnable avec garantie 24 mois. La livraison a pris 5 jours pour Constantine. Une expérience d'achat fluide."
+
+msgid "Customer Reviews"
+msgstr "Avis Clients"
+
+msgid "Proven Performance,"
+msgstr "Performance Prouvée,"
+
+msgid "Satisfied Clients"
+msgstr "Clients Satisfaits"
+
+msgid "Car owners and mechanics across Algeria who chose our complete engines."
+msgstr "Propriétaires et mécaniciens à travers l'Algérie qui ont choisi nos moteurs complets."
+
+msgid "Verified Buyer"
+msgstr "Acheteur Vérifié"
+
+msgid "%d out of 5"
+msgstr "%d sur 5"
+
+msgid "Tested Before Shipping"
+msgstr "Testé Avant Expédition"
+
+msgid "Compression, leaks & rotation"
+msgstr "Compression, fuites et rotation"
+
+msgid "Real Warranty"
+msgstr "Garantie Réelle"
+
+msgid "Up to 24 Months"
+msgstr "Jusqu'à 24 Mois"
+
+msgid "Palletized Shipping"
+msgstr "Expédition Sur Palette"
+
+msgid "All 58 Wilayas"
+msgstr "Sur Les 58 Wilayas"
+
+msgid "Expert Support"
+msgstr "Support Expert"
+
+msgid "Before & After Purchase"
+msgstr "Avant et Après Achat"
+
+msgid "All engines come with a written warranty covering manufacturing defects. Warranty does not cover damage caused by misuse or failure to perform oil changes on schedule."
+msgstr "Tous les moteurs sont accompagnés d'une garantie écrite. La garantie ne couvre pas les dommages dus à une mauvaise utilisation ou à un manque d'entretien."
+
+msgid "Coverage Built For"
+msgstr "Couverture Conçue Pour"
+
+msgid "Every Engine"
+msgstr "Chaque Moteur"
+
+msgid "Warranty duration depends on engine condition — the newer the engine, the longer the coverage."
+msgstr "La durée de garantie dépend de l'état du moteur — plus le moteur est récent, plus la couverture est longue."
+
+msgid "Months"
+msgstr "Mois"
+
+msgid "Every engine undergoes compression, leak, and rotation testing before leaving our warehouse — no surprises after installation."
+msgstr "Chaque moteur subit des tests de compression, de fuite et de rotation avant de quitter l'entrepôt."
+
+msgid "6 to 24 months warranty depending on engine condition, covering manufacturing defects with after-sales technical support."
+msgstr "Garantie de 6 à 24 mois selon l'état du moteur, couvrant les défauts de fabrication avec support technique."
+
+msgid "Specialized Pallet Freight"
+msgstr "Fret Spécialisé sur Palette"
+
+msgid "Engines weighing 80 to 300 kg are secured on wooden pallets and safely shipped nationwide."
+msgstr "Les moteurs pesant de 80 à 300 kg sont fixés sur des palettes et expédiés en toute sécurité."
+
+msgid "Expert Technical Support"
+msgstr "Support Technique Expert"
+
+msgid "Our technical team helps you identify the exact matching engine for your car — before ordering and after delivery."
+msgstr "Notre équipe technique vous aide à identifier le moteur exact pour votre voiture."
+
+msgid "Why MotorDZ"
+msgstr "Pourquoi MotorDZ"
+
+msgid "Complete Engines,"
+msgstr "Moteurs Complets,"
+
+msgid "Total Confidence"
+msgstr "Confiance Totale"
+
+msgid "We don't sell individual spare parts — we sell complete plug-and-play engines, each inspected, documented, and guaranteed."
+msgstr "Nous ne vendons pas de pièces détachées — nous vendons des moteurs complets prêts à l'emploi."
+
+msgid "Engine Catalog"
+msgstr "Catalogue Moteurs"
+
+msgid "Tested & guaranteed complete engines — ready to mount. Use filters to find the compatible match for your vehicle."
+msgstr "Moteurs testés et garantis — prêts à monter. Utilisez les filtres pour trouver la compatibilité."
+
+msgid "Search Filters"
+msgstr "Filtres de Recherche"
+
+msgid "Try adjusting your filters or contact us so we can find your required engine."
+msgstr "Essayez d'ajuster vos filtres ou contactez-nous pour trouver votre moteur."
+
+msgid "Engine Image"
+msgstr "Image du Moteur"
+
+msgid "Sale"
+msgstr "Promo"
+
+msgid "%s Months Warranty — %s"
+msgstr "Garantie %s Mois — %s"
+
+msgid "Contact us to confirm compatibility"
+msgstr "Contactez-nous pour confirmer la compatibilité"
+
+msgid "View Details"
+msgstr "Voir les Détails"
+
+msgid "Hello, I am interested in %1$s priced at %2$s"
+msgstr "Bonjour, je suis intéressé par %1$s au prix de %2$s"
+
+msgid "Delivery 3-7 days"
+msgstr "Livraison 3-7 jours"
+
+msgid "Instant Shipping"
+msgstr "Expédition Immédiate"
+
+msgid "Out of Stock"
+msgstr "Rupture de Stock"
+
+msgid "Previous Image"
+msgstr "Image Précédente"
+
+msgid "Next Image"
+msgstr "Image Suivante"
+
+msgid "Zoom Image"
+msgstr "Zoomer l'Image"
+
+msgid "Saved %s"
+msgstr "Économisé %s"
+
+msgid "Warranty %s Months"
+msgstr "Garantie %s Mois"
+
+msgid "Cash on Delivery"
+msgstr "Paiement à la Livraison"
+
+msgid "Contact via WhatsApp"
+msgstr "Contacter via WhatsApp"
+
+msgid "Payment Methods:"
+msgstr "Méthodes de Paiement :"
+
+msgid "Full Specifications"
+msgstr "Spécifications Complètes"
+
+msgid "Compatibility"
+msgstr "Compatibilité"
+
+msgid "Description & Shipping"
+msgstr "Description et Expédition"
+
+msgid "Reviews"
+msgstr "Avis"
+
+msgid "Detailed specifications have not been added for this engine yet. Contact us to receive the complete spec sheet."
+msgstr "Les spécifications détaillées n'ont pas encore été ajoutées pour ce moteur."
+
+msgid "This complete engine fits the following car models:"
+msgstr "Ce moteur complet est compatible avec les modèles de voitures suivants :"
+
+msgid "Not sure about compatibility? Send us your VIN (chassis number) and we will verify before you buy."
+msgstr "Pas sûr de la compatibilité ? Envoyez-nous votre VIN (numéro de châssis) et nous vérifierons."
+
+msgid "Contact us with your car model to confirm compatibility for this engine."
+msgstr "Contactez-nous avec le modèle de votre voiture pour confirmer la compatibilité."
+
+msgid "Shipping & Packaging"
+msgstr "Expédition & Emballage"
+
+
+msgid "Change Language"
+msgstr "Changer de langue"
+
+msgid "Petrol"
+msgstr "Essence"
+
+msgid "Diesel"
+msgstr "Diesel"
+
+msgid "Hybrid"
+msgstr "Hybride"
+
+msgid "Brand New"
+msgstr "Neuf"
+
+msgid "Rebuilt"
+msgstr "Reconditionné"
+
+msgid "Tested Used"
+msgstr "Occasion testée"
+
+msgid "CIB / Edahabia"
+msgstr "CIB / Edahabia"
+
+msgid "Basic"
+msgstr "Basique"
+
+msgid "Standard"
+msgstr "Standard"
+
+msgid "Excellent"
+msgstr "Excellent"
+
+msgid "Premium"
+msgstr "Premium"
+
+msgid "Tested used engines with operational defect warranty"
+msgstr "Moteurs d'occasion testés avec garantie contre les défauts de fonctionnement"
+
+msgid "Rebuilt engines with OEM parts & full inspection"
+msgstr "Moteurs reconditionnés avec pièces OEM et inspection complète"
+
+msgid "Professionally remanufactured engines with extended coverage"
+msgstr "Moteurs reconditionnés professionnellement avec couverture étendue"
+
+msgid "Factory-fresh complete engines with maximum coverage"
+msgstr "Moteurs complets neufs d'usine avec couverture maximale"
+
+#: inc/engine-meta-box.php
+msgid "Cast Iron"
+msgstr "Fonte"
+
+#: inc/engine-meta-box.php
+msgid "Aluminum"
+msgstr "Aluminium"
+
+#: inc/engine-meta-box.php
+msgid "Direct Injection"
+msgstr "Injection directe"
+
+#: inc/engine-meta-box.php
+msgid "Indirect Injection"
+msgstr "Injection indirecte"
+
+#: inc/engine-meta-box.php
+msgid "Carburetor"
+msgstr "Carburateur"
+
+#: functions.php
+msgid "Pay in cash upon engine inspection & delivery."
+msgstr "Payez en espèces après inspection du moteur et livraison."
+
+msgid "On Backorder"
+msgstr "En Réapprovisionnement"
+
+# Warranty tier labels shown beside the duration on the engine card and the
+# single-product page. Kept as contextual entries because the same words also
+# appear as standalone customizer labels with the same translation; the theme
+# reads them via _x( ..., 'Warranty Tier' ).
+msgctxt "Warranty Tier"
+msgid "Basic"
+msgstr "Basique"
+
+msgctxt "Warranty Tier"
+msgid "Standard"
+msgstr "Standard"
+
+msgctxt "Warranty Tier"
+msgid "Excellent"
+msgstr "Excellent"
+
+msgctxt "Warranty Tier"
+msgid "Premium"
+msgstr "Premium"
+
+# Shown in the empty "no matching engines" state, which is the only way back
+# when a filter combination returns nothing: one button reopens the filter
+# drawer, the other clears every active filter.
+msgid "Adjust Filters"
+msgstr "Ajuster les Filtres"
+
+msgid "Clear All Filters"
+msgstr "Effacer Tous les Filtres"
+
+# Phone-first order flow. Checkout collects no email address — almost nobody in
+# this market shops with one — so no order confirmation is ever sent and the
+# shop calls the customer instead. These strings carry that: the thank-you page
+# is the only confirmation the customer receives, and the admin column is how
+# the owner finds the number to dial.
+msgid "No phone number"
+msgstr "Aucun numéro de téléphone"
+
+msgid "We will call you to confirm your order"
+msgstr "Nous vous appellerons pour confirmer votre commande"
+
+msgid "One of our team will telephone you shortly to confirm the engine, the delivery address and the total before we dispatch. Please keep your phone nearby."
+msgstr "Un membre de notre équipe vous téléphonera prochainement pour confirmer le moteur, l'adresse de livraison et le montant total avant l'expédition. Merci de garder votre téléphone à portée de main."
+
+msgid "We will call:"
+msgstr "Nous appellerons le :"
+
+msgid "Is this number wrong? Contact us with your order reference and we will correct it."
+msgstr "Ce numéro est incorrect ? Contactez-nous avec votre référence de commande et nous le corrigerons."

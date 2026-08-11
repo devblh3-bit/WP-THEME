@@ -1,0 +1,1626 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: MotorDZ v2 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-04 20:38+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: MotorDZ POT Generator\n"
+"X-Domain: motordz\n"
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/comments.php:31
+msgid "%1$s at %2$s"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/single.php:23
+msgid "%1$s • By %2$s"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/testimonials.php:66
+msgid "%d out of 5"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:235
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-product.php:88
+msgid "%s HP"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:233
+msgid "%s Months"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-product.php:69
+msgid "%s Months Warranty — %s"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:237
+msgid "%s kg"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:105
+msgid "+180 Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:140
+msgid "+20 Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:110
+msgid "+220 Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:125
+msgid "+300 Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:135
+msgid "+35 Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:115
+msgid "+45 Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:130
+msgid "+80 Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:120
+msgid "+90 Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:980
+msgid "06XX XX XX XX or 07XX XX XX XX"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:228
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:99
+msgid "150,000 - 250,000 DZD"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:229
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:100
+msgid "250,000 - 400,000 DZD"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/why-choose-us.php:17
+msgid "6 to 24 months warranty depending on engine condition, covering manufacturing defects with after-sales technical support."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/testimonials.php:37
+msgid "A complete engine at a reasonable price with a 24-month warranty. Delivery took 5 days to Constantine and was well-organized. A smooth purchasing experience."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:383
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:388
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-product.php:112
+msgid "Add to Cart"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-product.php:72
+msgid "Add to Favorites"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:234
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:107
+msgid "Additional Details"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:206
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:173
+msgid "Address"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:138
+msgid "Agricultural Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:41
+msgid "Algeria's #1 store for complete plug-and-play automotive engines. Tested & guaranteed engines for over 200 car models with dedicated pallet shipping across 58 wilayas."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/testimonials.php:15
+msgid "Algiers"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/trust-bar.php:25
+msgid "All 58 Wilayas"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/shipping-info.php:15
+msgid "All 58 wilayas covered with a reliable heavy freight logistics network from warehouse directly to your workshop."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:90
+msgid "All Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/warranty-section.php:11
+msgid "All engines come with a written warranty covering manufacturing defects. Warranty does not cover damage caused by misuse or failure to perform oil changes on schedule."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:179
+msgid "An error occurred, please try again"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:407
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:453
+msgid "Apply Filters"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:224
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:95
+msgid "Approximate Budget"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/archive.php:13
+msgid "Archive"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/404.php:27
+msgid "Back to Home"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:146
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:237
+msgid "Bank Transfer"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:228
+msgid "Basic — 6 Months"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/trust-bar.php:30
+msgid "Before & After Purchase"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:70
+msgid "Block Type"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/index.php:19
+msgid "Blog"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:47
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:70
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:444
+msgid "Brand"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:313
+msgid "Brand New"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/search.php:69
+msgid "Browse All Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/engine-types.php:21
+msgid "Browse By"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/404.php:32
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/index.php:68
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/hero.php:69
+msgid "Browse Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:268
+msgid "CF7 Form Shortcode (leave empty for built-in form)"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:145
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:236
+msgid "CIB / Edahabia"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:32
+msgid "Can't Find Your Engine?"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:215
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:84
+msgid "Car Model"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/hero.php:19
+msgid "Car Models Covered"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/testimonials.php:14
+msgid "Car Owner"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/testimonials.php:47
+msgid "Car owners and mechanics across Algeria who chose our complete engines."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/header.php:94
+msgid "Cart"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:144
+msgid "Cash On Delivery"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:213
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:235
+msgid "Cash on Delivery"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/page-checkout.php:21
+msgid "Cash on Delivery upon Engine Inspection"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:303
+msgid "Categories"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/engine-types.php:21
+msgid "Category"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/header.php:75
+msgid "Change Language"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:960
+msgid "City / Commune"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:961
+msgid "City name..."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:172
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/header.php:116
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/sidebar.php:26
+msgid "Close"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/header.php:161
+msgid "Close Search"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/comments.php:107
+msgid "Comments are closed."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:270
+msgid "Compatibility"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:50
+msgid "Compatibility (Car Models)"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:129
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/hero.php:12
+msgid "Complete Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/why-choose-us.php:36
+msgid "Complete Engines,"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/trust-bar.php:15
+msgid "Compression, leaks & rotation"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/hero.php:98
+msgid "Compression:"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/how-it-works.php:16
+msgid "Confirm Order"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/testimonials.php:33
+msgid "Constantine"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:94
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:116
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:305
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:31
+msgid "Contact Us"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-product.php:100
+msgid "Contact us to confirm compatibility"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:304
+msgid "Contact us with your car model to confirm compatibility for this engine."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:225
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:226
+msgid "Contact via WhatsApp"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:500
+msgid "Could not add engine to cart"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:56
+msgid "Could not send inquiry. Please try again or contact us directly."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/warranty-section.php:21
+msgid "Coverage Built For"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:406
+msgid "Currently Out of Stock"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/testimonials.php:45
+msgid "Customer Reviews"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:75
+msgid "Cylinders"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:156
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/shipping-info.php:43
+msgid "DZD"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:96
+msgid "Dark (Default)"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:91
+msgid "Default Theme"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:53
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:454
+msgid "Default sorting"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:64
+msgid "Delivery 3-7 days"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:108
+msgid "Describe your current engine issue or any notes to help us find the perfect match..."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:271
+msgid "Description & Shipping"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:290
+msgid "Detailed specifications have not been added for this engine yet. Contact us to receive the complete spec sheet."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:323
+msgid "Diesel"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:108
+msgid "Diesel Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:28
+msgid "Displaying engines requires WooCommerce."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/how-it-works.php:26
+msgid "Doorstep Delivery"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:197
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:166
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:80
+msgid "Email Address"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/brands-marquee.php:24
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/hero.php:20
+msgid "Engine Brands"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/page-cart.php:14
+msgid "Engine Cart"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/archive-product.php:20
+msgid "Engine Catalog"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:45
+msgid "Engine Code"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:219
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:91
+msgid "Engine Code (Optional)"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:65
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:185
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:201
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:447
+msgid "Engine Condition"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:25
+msgid "Engine Displacement"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/sidebar.php:23
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/sidebar.php:25
+msgid "Engine Filters"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-product.php:49
+msgid "Engine Image"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/404.php:17
+msgid "Engine Not Found"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:98
+msgid "Engine Technical Specifications"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:92
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/engine-types.php:20
+msgid "Engine Types"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:178
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:505
+msgid "Engine added to cart"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:62
+msgid "Engine weight in kilograms (for shipping)."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:302
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/featured-engines.php:24
+msgid "Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/hero.php:18
+msgid "Engines Available"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:306
+msgid "Engines Shipped Monthly"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/shipping-info.php:16
+msgid "Engines are fully insured throughout transit — any transport damage is 100% covered by us."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/why-choose-us.php:22
+msgid "Engines weighing 80 to 300 kg are secured on wooden pallets and safely shipped nationwide."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/page-checkout.php:16
+msgid "Enter your details to have your complete plug-and-play engine delivered directly to your door with guaranteed quality"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/warranty-section.php:21
+msgid "Every Engine"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/shipping-info.php:14
+msgid "Every engine is mounted on a pallet and tightly shrink-wrapped to support heavy weight (80–300 kg) during transit."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/why-choose-us.php:12
+msgid "Every engine undergoes compression, leak, and rotation testing before leaving our warehouse — no surprises after installation."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:270
+msgid "Example: [contact-form-7 id=\"123\" title=\"Engine Inquiry\"]"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:230
+msgid "Excellent — 18 Months"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/trust-bar.php:29
+msgid "Expert Support"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/why-choose-us.php:26
+msgid "Expert Technical Support"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:232
+msgid "Facebook (URL)"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/hero.php:13
+msgid "Factory-grade complete engines — tested, compression-checked & guaranteed. From Renault to Peugeot, Hyundai to Volkswagen, covering over 200 car models."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/featured-engines.php:24
+msgid "Featured"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:42
+msgid "Filter engines by brand"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:180
+msgid "Filter engines by condition"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:88
+msgid "Filter engines by fuel type"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:141
+msgid "Filter engines by price range"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:219
+msgid "Filter engines by warranty duration"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:201
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/hero.php:64
+msgid "Find Your Engine"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:942
+msgid "First and Last Name..."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:235
+msgid "First column in footer."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/featured-engines.php:113
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-product.php:98
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-product.php:100
+msgid "Fits:"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:233
+msgid "Footer Column 1"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:244
+msgid "Footer Column 2"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:73
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:110
+msgid "Footer Menu"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/shipping-info.php:26
+msgid "For Heavy Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:1013
+msgid "Free Express Shipping (58 Wilayas)"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/shipping-info.php:44
+msgid "Free Shipping Threshold"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:288
+msgid "Free Shipping Threshold (DZD)"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:153
+msgid "From"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/how-it-works.php:37
+msgid "From selecting your engine to doorstep delivery — 4 clear steps."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:40
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:93
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:123
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:445
+msgid "Fuel Type"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:941
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:69
+msgid "Full Name"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:269
+msgid "Full Specifications"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/page-checkout.php:19
+msgid "Fully Tested & Inspected Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/testimonials.php:32
+msgid "Garage Owner"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:32
+msgid "HP"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/shipping-info.php:59
+msgid "Heavy Freight To All Wilayas"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:133
+msgid "Heavy Machinery Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:46
+msgid "Hello, I am interested in %1$s priced at %2$s"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:100
+msgid "Help & Support"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:117
+msgid "Hero Badge"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:135
+msgid "Hero Subtitle"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:125
+msgid "Hero Title"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:88
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:63
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:301
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:438
+msgid "Home"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:30
+msgid "Horsepower"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:93
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:304
+msgid "How It Works"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/how-it-works.php:35
+msgid "How To Order"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:325
+msgid "Hybrid"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:113
+msgid "Hybrid Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:85
+msgid "Injection System"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/how-it-works.php:21
+msgid "Inspect & Package"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:241
+msgid "Instagram (URL)"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:100
+msgid "Instant Shipping"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:404
+msgid "Instant Shipping Available"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/shipping-info.php:16
+msgid "Insured Transit"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:482
+msgid "Invalid engine"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/index.php:25
+msgid "Latest Articles"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/comments.php:114
+msgid "Leave a Comment"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:97
+msgid "Light"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/hero.php:95
+msgid "Live Inspection"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/testimonials.php:23
+msgid "Master Mechanic"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/header.php:100
+msgid "Menu"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/header.php:134
+msgid "Mobile Menu"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/warranty-section.php:33
+msgid "Months"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/featured-engines.php:23
+msgid "Most Requested"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:83
+msgid "MotorDZ — Appearance"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:181
+msgid "MotorDZ — Contact Details"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:109
+msgid "MotorDZ — Hero Banner"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:360
+msgid "MotorDZ — Legal Pages"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:280
+msgid "MotorDZ — Shipping"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:327
+msgid "MotorDZ — Warranty"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:852
+msgid "MotorDZ:"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:41
+msgid "MotorDZ: Brand Filter"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:179
+msgid "MotorDZ: Engine Condition Filter"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:87
+msgid "MotorDZ: Fuel Type Filter"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:140
+msgid "MotorDZ: Price Filter"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:218
+msgid "MotorDZ: Warranty Filter"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:205
+msgid "Name"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/shipping-info.php:15
+msgid "Nationwide Freight Delivery"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/comments.php:99
+msgid "Newer Comments"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/single.php:81
+msgid "Next"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:155
+msgid "Next Image"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/index.php:63
+msgid "No articles found"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/index.php:64
+msgid "No content has been published yet. Browse our complete engines in the shop."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:46
+msgid "No engines available to display at this time."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:448
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/archive-product.php:81
+msgid "No matching engines found"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/archive.php:51
+msgid "No posts found in this archive."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/search.php:64
+msgid "No results found"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:302
+msgid "Not sure about compatibility? Send us your VIN (chassis number) and we will verify before you buy."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/comments.php:98
+msgid "Older Comments"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:52
+msgid "One car model per line or separated by commas."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:349
+msgid "One tier per line formatted as: Months | Name | Description"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/testimonials.php:24
+msgid "Oran"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/page-checkout.php:14
+msgid "Order Checkout"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:583
+msgid "Order Confirmed — Reference #%s"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/featured-engines.php:121
+msgid "Order Now"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/why-choose-us.php:27
+msgid "Our technical team helps you identify the exact matching engine for your car — before ordering and after delivery."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:102
+msgid "Out of Stock"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:230
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:101
+msgid "Over 400,000 DZD"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/hero.php:11
+msgid "Over 500 engines available for immediate delivery"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/page.php:34
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/single.php:53
+msgid "Pages:"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/page-checkout.php:20
+msgid "Pallet Freight Shipping across 58 Wilayas"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/shipping-info.php:55
+msgid "Palletized Engine Shipping"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/trust-bar.php:24
+msgid "Palletized Shipping"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/shipping-info.php:9
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:63
+msgid "Palletized shipping to all wilayas — delivery within 3 to 7 days"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:123
+msgid "Passenger Car Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:234
+msgid "Payment Methods:"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:321
+msgid "Petrol"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:103
+msgid "Petrol Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:189
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:159
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:209
+msgid "Phone"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:979
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:73
+msgid "Phone Number"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:416
+msgid "Place Order"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:54
+msgid "Please fill in all required fields (Name, Phone, Car Model)."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/comments.php:117
+msgid "Post Comment"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/hero.php:101
+msgid "Pre-shipment Engine Test"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:231
+msgid "Premium — 24 Months"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/single.php:78
+msgid "Previous"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:152
+msgid "Previous Image"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:146
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:162
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:446
+msgid "Price Range"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:109
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/header.php:54
+msgid "Primary Menu"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:24
+msgid "Privacy Policy"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:366
+msgid "Privacy Policy Page"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/testimonials.php:46
+msgid "Proven Performance,"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:398
+msgid "Quantity"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:71
+msgid "Quick Links"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:129
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/hero.php:12
+msgid "Ready to Mount"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/trust-bar.php:19
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/why-choose-us.php:16
+msgid "Real Warranty"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:316
+msgid "Rebuilt"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:411
+msgid "Related Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/comments.php:56
+msgid "Reply"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:408
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:455
+msgid "Reset Filters"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/search.php:18
+msgid "Results for: <span class=\"text-gradient-brand\">%s</span>"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:26
+msgid "Return Policy"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:368
+msgid "Return Policy Page"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/how-it-works.php:17
+msgid "Review specs and price, then confirm your order — Cash on delivery available."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/page-cart.php:16
+msgid "Review your selected engines and proceed to checkout quickly and securely"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:273
+msgid "Reviews"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:393
+msgid "SALE"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/how-it-works.php:27
+msgid "Safe pallet shipping directly to your wilaya within 3 to 7 days, plug-and-play ready."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-product.php:57
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:94
+msgid "Sale"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/testimonials.php:46
+msgid "Satisfied Clients"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:195
+msgid "Saved %s"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/header.php:89
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/searchform.php:27
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/hero.php:58
+msgid "Search"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/hero.php:56
+msgid "Search Engine"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/archive-product.php:58
+msgid "Search Filters"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/search.php:13
+msgid "Search Results"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/hero.php:56
+msgid "Search engine code (K9K) or car model..."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/searchform.php:18
+msgid "Search engine: code, brand, or car model…"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/searchform.php:11
+msgid "Search for engine"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:246
+msgid "Second column in footer."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/how-it-works.php:11
+msgid "Select Your Engine"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:952
+msgid "Select your Wilaya — 58 Wilayas"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/engine-types.php:22
+msgid "Select your engine category — petrol or diesel, passenger car or commercial vehicle — and explore all complete in-stock options."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:113
+msgid "Send Engine Inquiry"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:239
+msgid "Send Inquiry"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:33
+msgid "Send us your car model and engine code, and our technical team will contact you with the best available complete engine match and pricing."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:180
+msgid "Sending..."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/shipping-info.php:48
+msgid "Shipped Monthly"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/shipping-info.php:25
+msgid "Shipping & Delivery"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:313
+msgid "Shipping & Packaging"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/page-checkout.php:15
+msgid "Shipping & Payment Details"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:296
+msgid "Shipping Note"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:314
+msgid "Shipping Section Image"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:46
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:426
+msgid "Shop"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:222
+msgid "Shop Filters"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/page-cart.php:15
+msgid "Shopping Cart"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:446
+msgid "Showing %d engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:99
+msgid "Shown to new visitors before they make a selection. Can always be toggled using the sun/moon icon in top bar."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/how-it-works.php:36
+msgid "Simple 4-Step Process"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/header.php:38
+msgid "Skip to content"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:55
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:459
+msgid "Sort by average rating"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:56
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:456
+msgid "Sort by latest"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:54
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:455
+msgid "Sort by popularity"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:58
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:458
+msgid "Sort by price: high to low"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:57
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:457
+msgid "Sort by price: low to high"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/shipping-info.php:26
+msgid "Specialized Freight"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/why-choose-us.php:21
+msgid "Specialized Pallet Freight"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:229
+msgid "Standard — 12 Months"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:153
+msgid "Stat: Car Models"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:161
+msgid "Stat: Engine Brands"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:145
+msgid "Stat: Engines Available"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:169
+msgid "Stat: Warranty"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:557
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:951
+msgid "State / Wilaya"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:473
+msgid "Store is not active"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:969
+msgid "Street Address / District"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:970
+msgid "Street name, district, or landmark..."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:183
+msgid "Switch to Dark Mode"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:182
+msgid "Switch to Light Mode"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/how-it-works.php:12
+msgid "Tell us your car model or engine code and we will match the exact complete engine."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:25
+msgid "Terms & Conditions"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:367
+msgid "Terms & Conditions Page"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/archive-product.php:36
+msgid "Tested & guaranteed complete engines — ready to mount. Use filters to find the compatible match for your vehicle."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/trust-bar.php:14
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/why-choose-us.php:11
+msgid "Tested Before Shipping"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:319
+msgid "Tested Used"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/testimonials.php:19
+msgid "The Renault K9K engine arrived packaged on a pallet in excellent condition. The workshop installed it without any issue, and it is still running like new 8 months later. Highly recommended."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/404.php:18
+msgid "The page you are looking for has been moved or is no longer available. Search for your engine directly or return home."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:296
+msgid "This complete engine fits the following car models:"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:852
+msgid "This engine does not have a featured image. Adding a photo is strongly recommended before publishing for best presentation in the store."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:487
+msgid "This engine is currently out of stock"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:250
+msgid "TikTok (URL)"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:71
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:124
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:163
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:202
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:246
+msgid "Title:"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:155
+msgid "To"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/header.php:84
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/header.php:128
+msgid "Toggle Theme"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/header.php:84
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/header.php:128
+msgid "Toggle light/dark mode"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:35
+msgid "Torque"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/why-choose-us.php:36
+msgid "Total Confidence"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:128
+msgid "Truck Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/archive-product.php:82
+msgid "Try adjusting your filters or contact us so we can find your required engine."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/search.php:65
+msgid "Try searching by engine code or car model, or browse all engines."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:118
+msgid "Turbo Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:227
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:98
+msgid "Under 150,000 DZD"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/trust-bar.php:20
+msgid "Up to 24 Months"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:80
+msgid "Valves"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/testimonials.php:61
+msgid "Verified Buyer"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/featured-engines.php:27
+msgid "View All Engines"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:170
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/header.php:154
+msgid "View Cart"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-product.php:117
+msgid "View Details"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:27
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/hero.php:21
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/warranty-section.php:20
+msgid "Warranty"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:204
+msgid "Warranty %s Months"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:55
+msgid "Warranty Duration (Months)"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:369
+msgid "Warranty Page"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:224
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:245
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/filter-widgets.php:448
+msgid "Warranty Period"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:335
+msgid "Warranty Text"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:345
+msgid "Warranty Tiers"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/warranty-section.php:22
+msgid "Warranty duration depends on engine condition — the newer the engine, the longer the coverage."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:32
+msgid "We Will Find It"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/why-choose-us.php:37
+msgid "We don't sell individual spare parts — we sell complete plug-and-play engines, each inspected, documented, and guaranteed."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/testimonials.php:28
+msgid "We have been buying engines from them for our customers for a year. The pre-shipping inspection is real — every engine comes with a compression report. That is what sets them apart."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/how-it-works.php:22
+msgid "We perform a full compression and rotation test, then secure the engine on a wooden pallet."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:60
+msgid "Weight (kg)"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:62
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:44
+msgid "WhatsApp"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:222
+msgid "WhatsApp (URL)"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/why-choose-us.php:35
+msgid "Why MotorDZ"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:224
+msgid "Widget area appearing alongside engine listings in the shop."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/shipping-info.php:14
+msgid "Wooden Pallet Packaging"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:214
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:180
+msgid "Working Hours"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/customizer.php:259
+msgid "YouTube (URL)"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/comments.php:119
+msgid "Your Comment"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/comments.php:41
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:52
+msgid "Your engine inquiry has been sent successfully! Our team will contact you shortly."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:181
+msgid "Your inquiry has been sent! We will contact you shortly."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/functions.php:1022
+msgid "Your personal data will be used to process your order and coordinate engine shipping in accordance with our privacy policy."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/woocommerce/content-single-product.php:160
+msgid "Zoom Image"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:27
+msgid "e.g., 1.5L"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:82
+msgid "e.g., 16"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:37
+msgid "e.g., 240 Nm"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:77
+msgid "e.g., 4"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:47
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:220
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:92
+msgid "e.g., K9K"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:216
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:85
+msgid "e.g., Renault Symbol 2015"
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/footer.php:139
+msgid "© %s MotorDZ — All rights reserved. Complete engines only."
+msgstr ""
+
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/engine-meta-box.php:131
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/inc/shortcodes.php:226
+#: e:/Work/xampp/htdocs/Projects/wordpress/wp-content/themes/motordz-v2/template-parts/contact-form.php:97
+msgid "— Select —"
+msgstr ""
+
+
+#: inc/customizer.php
+msgid "Basic"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Standard"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Excellent"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Premium"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Tested used engines with operational defect warranty"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Rebuilt engines with OEM parts & full inspection"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Professionally remanufactured engines with extended coverage"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Factory-fresh complete engines with maximum coverage"
+msgstr ""
+
+#: woocommerce/archive-product.php
+msgid "Adjust Filters"
+msgstr ""
+
+#: woocommerce/archive-product.php
+msgid "Clear All Filters"
+msgstr ""
+
+#: functions.php
+msgid "No phone number"
+msgstr ""
+
+#: functions.php
+msgid "We will call you to confirm your order"
+msgstr ""
+
+#: functions.php
+msgid "One of our team will telephone you shortly to confirm the engine, the delivery address and the total before we dispatch. Please keep your phone nearby."
+msgstr ""
+
+#: functions.php
+msgid "We will call:"
+msgstr ""
+
+#: functions.php
+msgid "Is this number wrong? Contact us with your order reference and we will correct it."
+msgstr ""

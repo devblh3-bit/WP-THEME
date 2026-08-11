@@ -1,0 +1,35 @@
+<!-- WPML / Polylang Language Configuration File for MotorDZ Theme -->
+<!--
+    Lists the theme_mods entries that hold translatable prose so WPML's String
+    Translation picks them up automatically.
+
+    Kept in sync with motordz_register_polylang_strings() in functions.php.
+    URLs (social profiles, shipping image) and numeric settings
+    (free_shipping_threshold) are intentionally omitted — they are not
+    language-dependent. motordz_default_theme is a UI preference, not text.
+
+    NOTE: the option name is theme_mods_{stylesheet-directory}, so it must stay
+    "theme_mods_motordz-v2" (the folder name) — not the "motordz" text domain.
+-->
+<wpml-config>
+    <admin-texts>
+        <key name="theme_mods_motordz-v2">
+            <key name="address" />
+            <key name="contact_form_shortcode" />
+            <key name="email" />
+            <key name="hero_badge" />
+            <key name="hero_subtitle" />
+            <key name="hero_title" />
+            <key name="hours" />
+            <key name="monthly_engines" />
+            <key name="phone" />
+            <key name="shipping_note" />
+            <key name="stat_brands" />
+            <key name="stat_engines" />
+            <key name="stat_models" />
+            <key name="stat_warranty" />
+            <key name="warranty_text" />
+            <key name="warranty_tiers" />
+        </key>
+    </admin-texts>
+</wpml-config>

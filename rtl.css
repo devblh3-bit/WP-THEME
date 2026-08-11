@@ -1,0 +1,140 @@
+/* ============================================================
+ * MotorDZ Theme - RTL (Right-to-Left) Stylesheet for Arabic
+ * Auto-enqueued by WordPress when is_rtl() is true.
+ * ============================================================ */
+
+/* --- 1. Typography & Font Family Overrides --- */
+body.rtl,
+[dir="rtl"] body,
+html[dir="rtl"] body {
+    font-family: 'Inter', 'Cairo', 'Noto Sans Arabic', system-ui, -apple-system, sans-serif;
+    line-height: 1.75;
+    text-align: right;
+}
+
+body.rtl h1, body.rtl h2, body.rtl h3, body.rtl h4, body.rtl h5, body.rtl h6,
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4, [dir="rtl"] h5, [dir="rtl"] h6 {
+    font-family: 'Space Grotesk', 'Cairo', 'Noto Sans Arabic', sans-serif;
+    letter-spacing: normal;
+}
+
+/* --- 2. Alignment & Layout Direction --- */
+body.rtl .alignleft,
+[dir="rtl"] .alignleft {
+    float: right;
+    margin: 0.5rem 0 1.5rem 1.5rem;
+}
+
+body.rtl .alignright,
+[dir="rtl"] .alignright {
+    float: left;
+    margin: 0.5rem 1.5rem 1.5rem 0;
+}
+
+/* --- 3. UI Icon Mirroring (Arrows & Chevrons) --- */
+[dir="rtl"] .lucide-arrow-right,
+[dir="rtl"] .lucide-chevron-right,
+[dir="rtl"] .engine-card .btn-brand .iconify,
+[dir="rtl"] .hero-actions .btn-brand .iconify {
+    transform: scaleX(-1);
+    display: inline-block;
+}
+
+/* Breadcrumb Separator Order */
+[dir="rtl"] .woocommerce-breadcrumb {
+    direction: rtl;
+    text-align: right;
+}
+[dir="rtl"] .woocommerce-breadcrumb .separator,
+[dir="rtl"] .woocommerce-breadcrumb span.divider {
+    transform: scaleX(-1);
+    display: inline-block;
+}
+
+/* --- 4. Drawer Slide Directions --- */
+/* Mobile Drawer Panel */
+[dir="rtl"] .mobile-menu {
+    left: auto;
+    right: 0;
+    border-left: none;
+    border-right: 1px solid var(--md-border);
+    transform: translateX(100%);
+}
+[dir="rtl"] .mobile-menu.open {
+    transform: translateX(0);
+}
+
+/* Cart Drawer Panel */
+[dir="rtl"] .cart-drawer {
+    right: auto;
+    left: 0;
+    border-left: none;
+    border-right: 1px solid var(--md-border);
+    transform: translateX(-100%);
+}
+[dir="rtl"] .cart-drawer.open,
+[dir="rtl"] .cart-drawer.active {
+    transform: translateX(0);
+}
+
+/* Filter Sidebar Drawer */
+[dir="rtl"] .filter-drawer {
+    left: auto;
+    right: 0;
+    transform: translateX(100%);
+}
+[dir="rtl"] .filter-drawer.open,
+[dir="rtl"] .filter-drawer.active {
+    transform: translateX(0);
+}
+
+/* --- 5. Positioning Badges & Card Overrides --- */
+[dir="rtl"] .engine-card-warranty {
+    left: auto;
+    right: 0.75rem;
+}
+
+[dir="rtl"] .engine-card-fav {
+    right: auto;
+    left: 0.75rem;
+}
+
+[dir="rtl"] .shipping-stat {
+    border-left: none;
+    border-right: 3px solid var(--md-green);
+    padding-left: 0;
+    padding-right: 1rem;
+}
+
+[dir="rtl"] .single-product-meta-item {
+    padding-left: 0;
+    padding-right: 1.5rem;
+}
+
+/* --- 6. WooCommerce Store Grid & Filter Overrides --- */
+[dir="rtl"] .woocommerce-ordering {
+    float: left;
+}
+
+[dir="rtl"] .woocommerce-result-count {
+    float: right;
+}
+
+[dir="rtl"] .price_slider_amount {
+    text-align: left;
+}
+
+[dir="rtl"] .widget_price_filter .price_slider_amount .button {
+    float: right;
+}
+
+[dir="rtl"] ul.products li.product .onsale,
+[dir="rtl"] .single-product .onsale {
+    right: auto;
+    left: 1rem;
+}
+
+[dir="rtl"] .woocommerce-tabs ul.tabs li {
+    margin-right: 0;
+    margin-left: 1rem;
+}

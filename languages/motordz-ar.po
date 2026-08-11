@@ -1,0 +1,1221 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: MotorDZ Theme 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-18 01:00+0000\n"
+"PO-Revision-Date: 2026-07-18 02:05+0000\n"
+"Last-Translator: MotorDZ Complete i18n Engine\n"
+"Language-Team: Arabic <ar@motordz.com>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+msgid "Engine Not Found"
+msgstr "المحرك غير موجود"
+
+msgid "The page you are looking for has been moved or is no longer available. Search for your engine directly or return home."
+msgstr "الصفحة التي تبحث عنها قد تم نقلها أو لم تعد متوفرة. ابحث عن محركك مباشرة أو عد إلى الصفحة الرئيسية."
+
+msgid "Back to Home"
+msgstr "العودة للرئيسية"
+
+msgid "Browse Engines"
+msgstr "تصفح المحركات"
+
+msgid "Archive"
+msgstr "الأرشيف"
+
+msgid "No posts found in this archive."
+msgstr "لا توجد مقالات في هذا الأرشيف."
+
+msgid "%1$s at %2$s"
+msgstr "%1$s في %2$s"
+
+msgid "Your comment is awaiting moderation."
+msgstr "تعليقك بانتظار المراجعة."
+
+msgid "Reply"
+msgstr "رد"
+
+msgid "Older Comments"
+msgstr "تعليقات أقدم"
+
+msgid "Newer Comments"
+msgstr "تعليقات أحدث"
+
+msgid "Comments are closed."
+msgstr "التعليقات مغلقة."
+
+msgid "Leave a Comment"
+msgstr "اترك تعليقاً"
+
+msgid "Post Comment"
+msgstr "أرسل التعليق"
+
+msgid "Your Comment"
+msgstr "تعليقك"
+
+msgid "Privacy Policy"
+msgstr "سياسة الخصوصية"
+
+msgid "Terms & Conditions"
+msgstr "الشروط والأحكام"
+
+msgid "Return Policy"
+msgstr "سياسة الاسترجاع والإرجاع"
+
+msgid "Warranty"
+msgstr "ضمان كتابي"
+
+msgid "Algeria's #1 store for complete plug-and-play automotive engines. Tested & guaranteed engines for over 200 car models with dedicated pallet shipping across 58 wilayas."
+msgstr "المتجر الأول في الجزائر للمحركات الكاملة الجاهزة للتركيب. محركات مفحوصة ومضمونة لأكثر من 200 موديل سيارة مع شحن متخصص عبر 58 ولاية."
+
+msgid "WhatsApp"
+msgstr "واتساب"
+
+msgid "Quick Links"
+msgstr "روابط سريعة"
+
+msgid "Footer Menu"
+msgstr "قائمة التذييل"
+
+msgid "Home"
+msgstr "الرئيسية"
+
+msgid "All Engines"
+msgstr "جميع المحركات"
+
+msgid "Engine Types"
+msgstr "أنواع المحركات"
+
+msgid "How It Works"
+msgstr "كيفية الطلب"
+
+msgid "Contact Us"
+msgstr "اتصل بنا"
+
+msgid "Help & Support"
+msgstr "المساعدة والدعم"
+
+msgid "© %s MotorDZ — All rights reserved. Complete engines only."
+msgstr "© %s موتور ديزاد — جميع الحقوق محفوظة. محركات كاملة فقط."
+
+msgid "Cash On Delivery"
+msgstr "الدفع عند الاستلام"
+
+msgid "Bank Transfer"
+msgstr "تحويل بنكي"
+
+msgid "View Cart"
+msgstr "عرض السلة"
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Shop"
+msgstr "المتجر"
+
+msgid "Default sorting"
+msgstr "الترتيب الافتراضي"
+
+msgid "Sort by popularity"
+msgstr "الترتيب حسب الشعبية"
+
+msgid "Sort by average rating"
+msgstr "الترتيب حسب التقييم"
+
+msgid "Sort by latest"
+msgstr "الترتيب حسب الأحدث"
+
+msgid "Sort by price: low to high"
+msgstr "الترتيب حسب السعر: من الأقل للأعلى"
+
+msgid "Sort by price: high to low"
+msgstr "الترتيب حسب السعر: من الأعلى للأقل"
+
+msgid "Primary Menu"
+msgstr "القائمة الرئيسية"
+
+msgid "Engine added to cart"
+msgstr "تمت إضافة المحرك إلى السلة"
+
+msgid "An error occurred, please try again"
+msgstr "حدث خطأ، يرجى المحاولة مرة أخرى"
+
+msgid "Sending..."
+msgstr "جاري الإرسال..."
+
+msgid "Your inquiry has been sent! We will contact you shortly."
+msgstr "تم إرسال طلبك! سنتصل بك قريباً."
+
+msgid "Switch to Light Mode"
+msgstr "التبديل للوضع الفاتح"
+
+msgid "Switch to Dark Mode"
+msgstr "التبديل للوضع الداكن"
+
+msgid "Shop Filters"
+msgstr "تصفية المتجر"
+
+msgid "Widget area appearing alongside engine listings in the shop."
+msgstr "منطقة الويدجت تظهر بجانب قائمة المحركات في المتجر."
+
+msgid "Footer Column 1"
+msgstr "العمود الأول في التذييل"
+
+msgid "First column in footer."
+msgstr "العمود الأول في التذييل."
+
+msgid "Footer Column 2"
+msgstr "العمود الثاني في التذييل"
+
+msgid "Second column in footer."
+msgstr "العمود الثاني في التذييل."
+
+msgid "Engines"
+msgstr "المحركات"
+
+msgid "Categories"
+msgstr "الأقسام"
+
+msgid "Add to Cart"
+msgstr "إضافة إلى السلة"
+
+msgid "SALE"
+msgstr "تخفيض"
+
+msgid "Quantity"
+msgstr "الكمية"
+
+msgid "Instant Shipping Available"
+msgstr "الشحن الفوري متوفر"
+
+msgid "Currently Out of Stock"
+msgstr "غير متوفر حالياً"
+
+msgid "Related Engines"
+msgstr "محركات ذات صلة"
+
+msgid "Place Order"
+msgstr "تأكيد الطلب الآن"
+
+msgid "Showing %d engines"
+msgstr "عرض %d محركات"
+
+msgid "No matching engines found"
+msgstr "لم يتم العثور على محركات مطابقة"
+
+msgid "Store is not active"
+msgstr "المتجر غير مفعل"
+
+msgid "Invalid engine"
+msgstr "محرك غير صالح"
+
+msgid "This engine is currently out of stock"
+msgstr "هذا المحرك غير متوفر حالياً"
+
+msgid "Could not add engine to cart"
+msgstr "تعذر إضافة المحرك إلى السلة"
+
+msgid "— Select your Wilaya —"
+msgstr "— اختر ولايتك —"
+
+msgid "Wilaya"
+msgstr "الولاية"
+
+msgid "Address"
+msgstr "العنوان"
+
+msgid "Municipality, Neighborhood, Street, House No..."
+msgstr "البلدية، الحي، الشارع، رقم المنزل..."
+
+msgid "Please select your Wilaya."
+msgstr "يرجى اختيار ولايتك."
+
+msgid "State / Wilaya"
+msgstr "الولاية"
+
+msgid "Order Confirmed — Reference #%s"
+msgstr "تم تأكيد الطلب — المرجع #%s"
+
+msgid "MotorDZ:"
+msgstr "موتور ديزاد:"
+
+msgid "This engine does not have a featured image. Adding a photo is strongly recommended before publishing for best presentation in the store."
+msgstr "هذا المحرك لا يحتوي على صورة بارزة. يوصى بشدة بإضافة صورة قبل النشر لأفضل عرض في المتجر."
+
+msgid "Full Name"
+msgstr "الاسم الكامل"
+
+msgid "First and Last Name..."
+msgstr "الاسم واللقب..."
+
+msgid "Select your Wilaya — 58 Wilayas"
+msgstr "اختر ولايتك — 58 ولاية"
+
+msgid "City / Commune"
+msgstr "المدينة / البلدية"
+
+msgid "City name..."
+msgstr "اسم المدينة..."
+
+msgid "Street Address / District"
+msgstr "عنوان الشارع / الحي"
+
+msgid "Street name, district, or landmark..."
+msgstr "اسم الشارع، الحي، أو معلم بارز..."
+
+msgid "Phone Number"
+msgstr "رقم الهاتف"
+
+msgid "06XX XX XX XX or 07XX XX XX XX"
+msgstr "06XX XX XX XX أو 07XX XX XX XX"
+
+msgid "Free Express Shipping (58 Wilayas)"
+msgstr "شحن سريع مجاني (58 ولاية)"
+
+msgid "Your personal data will be used to process your order and coordinate engine shipping in accordance with our privacy policy."
+msgstr "سيتم استخدام بياناتك الشخصية لمعالجة طلبك وتنسيق شحن المحرك وفقًا لسياسة الخصوصية الخاصة بنا."
+
+msgid "Skip to content"
+msgstr "الانتقال إلى المحتوى"
+
+msgid "Toggle Theme"
+msgstr "تغيير المظهر"
+
+msgid "Toggle light/dark mode"
+msgstr "التبديل بين الوضع الفاتح/الداكن"
+
+msgid "Search"
+msgstr "بحث"
+
+msgid "Cart"
+msgstr "السلة"
+
+msgid "Menu"
+msgstr "القائمة"
+
+msgid "Mobile Menu"
+msgstr "قائمة الهاتف"
+
+msgid "Close Search"
+msgstr "إغلاق البحث"
+
+msgid "MotorDZ — Appearance"
+msgstr "موتور ديزاد — المظهر"
+
+msgid "Default Theme"
+msgstr "المظهر الافتراضي"
+
+msgid "Dark (Default)"
+msgstr "الداكن (الافتراضي)"
+
+msgid "Light"
+msgstr "الفاتح"
+
+msgid "Shown to new visitors before they make a selection. Can always be toggled using the sun/moon icon in top bar."
+msgstr "يظهر للزوار الجدد قبل تحديد اختيارهم. يمكن تبديله دائماً عبر أيقونة الشمس/القمر في الشريط العلوي."
+
+msgid "MotorDZ — Hero Banner"
+msgstr "موتور ديزاد — البانر الرئيسي"
+
+msgid "Hero Badge"
+msgstr "شعار البانر"
+
+msgid "Hero Title"
+msgstr "عنوان البانر"
+
+msgid "Complete Engines"
+msgstr "محركات كاملة"
+
+msgid "Ready to Mount"
+msgstr "جاهزة للتركيب"
+
+msgid "Hero Subtitle"
+msgstr "العنوان الفرعي للبانر"
+
+msgid "Stat: Engines Available"
+msgstr "إحصائية: المحركات المتوفرة"
+
+msgid "Stat: Car Models"
+msgstr "إحصائية: موديلات السيارات"
+
+msgid "Stat: Engine Brands"
+msgstr "إحصائية: علامات المحركات"
+
+msgid "Stat: Warranty"
+msgstr "إحصائية: الضمان"
+
+msgid "MotorDZ — Contact Details"
+msgstr "موتور ديزاد — بيانات الاتصال"
+
+msgid "Phone"
+msgstr "الهاتف"
+
+msgid "Email Address"
+msgstr "البريد الإلكتروني"
+
+msgid "Working Hours"
+msgstr "ساعات العمل"
+
+msgid "WhatsApp (URL)"
+msgstr "رابط الواتساب"
+
+msgid "Facebook (URL)"
+msgstr "رابط الفيسبوك"
+
+msgid "Instagram (URL)"
+msgstr "رابط الانستجرام"
+
+msgid "TikTok (URL)"
+msgstr "رابط التيك توك"
+
+msgid "YouTube (URL)"
+msgstr "رابط اليوتيوب"
+
+msgid "CF7 Form Shortcode (leave empty for built-in form)"
+msgstr "الرمز المختصر لنموذج CF7 (اتركه فارغاً للنموذج المدمج)"
+
+msgid "Example: [contact-form-7 id=\"123\" title=\"Engine Inquiry\"]"
+msgstr "مثال: [contact-form-7 id=\"123\" title=\"استفسار عن محرك\"]"
+
+msgid "MotorDZ — Shipping"
+msgstr "موتور ديزاد — الشحن"
+
+msgid "Free Shipping Threshold (DZD)"
+msgstr "عتبة الشحن المجاني (د.ج)"
+
+msgid "Shipping Note"
+msgstr "ملاحظة الشحن"
+
+msgid "Engines Shipped Monthly"
+msgstr "المحركات المشحونة شهرياً"
+
+msgid "Shipping Section Image"
+msgstr "صورة قسم الشحن"
+
+msgid "MotorDZ — Warranty"
+msgstr "موتور ديزاد — الضمان"
+
+msgid "Warranty Text"
+msgstr "نص الضمان"
+
+msgid "Warranty Tiers"
+msgstr "مستويات الضمان"
+
+msgid "One tier per line formatted as: Months | Name | Description"
+msgstr "مستوى واحد في كل سطر بالتنسيق: الأشهر | الاسم | الوصف"
+
+msgid "MotorDZ — Legal Pages"
+msgstr "موتور ديزاد — الصفحات القانونية"
+
+msgid "Privacy Policy Page"
+msgstr "صفحة سياسة الخصوصية"
+
+msgid "Terms & Conditions Page"
+msgstr "صفحة الشروط والأحكام"
+
+msgid "Return Policy Page"
+msgstr "صفحة سياسة الاسترجاع"
+
+msgid "Warranty Page"
+msgstr "صفحة الضمان"
+
+msgid "Engine Displacement"
+msgstr "سعة المحرك"
+
+msgid "e.g., 1.5L"
+msgstr "مثال: 1.5 لتر"
+
+msgid "Horsepower"
+msgstr "قوة الحصان"
+
+msgid "HP"
+msgstr "حصان"
+
+msgid "Torque"
+msgstr "عزم الدوران"
+
+msgid "e.g., 240 Nm"
+msgstr "مثال: 240 نيوتن متر"
+
+msgid "Fuel Type"
+msgstr "نوع الوقود"
+
+msgid "Engine Code"
+msgstr "كود المحرك"
+
+msgid "e.g., K9K"
+msgstr "مثال: K9K"
+
+msgid "Compatibility (Car Models)"
+msgstr "التوافق (موديلات السيارات)"
+
+msgid "One car model per line or separated by commas."
+msgstr "موديل واحد لكل سطر أو مفصول بفواصل."
+
+msgid "Warranty Duration (Months)"
+msgstr "مدة الضمان (بالأشهر)"
+
+msgid "Weight (kg)"
+msgstr "الوزن (كجم)"
+
+msgid "Engine weight in kilograms (for shipping)."
+msgstr "وزن المحرك بالكيلوجرام (للشحن)."
+
+msgid "Engine Condition"
+msgstr "حالة المحرك"
+
+msgid "Block Type"
+msgstr "نوع الكتلة"
+
+msgid "Cylinders"
+msgstr "عدد الأسطوانات"
+
+msgid "e.g., 4"
+msgstr "مثال: 4"
+
+msgid "Valves"
+msgstr "عدد الصمامات"
+
+msgid "e.g., 16"
+msgstr "مثال: 16"
+
+msgid "Injection System"
+msgstr "نظام الحقن"
+
+msgid "Engine Technical Specifications"
+msgstr "المواصفات الفنية للمحرك"
+
+msgid "— Select —"
+msgstr "— اختر —"
+
+msgid "%s Months"
+msgstr "%s شهر"
+
+msgid "%s HP"
+msgstr "%s حصان"
+
+msgid "%s kg"
+msgstr "%s كجم"
+
+msgid "MotorDZ: Brand Filter"
+msgstr "موتور ديزاد: تصفية العلامة التجارية"
+
+msgid "Filter engines by brand"
+msgstr "تصفية المحركات حسب العلامة التجارية"
+
+msgid "Brand"
+msgstr "العلامة التجارية"
+
+msgid "Title:"
+msgstr "العنوان:"
+
+msgid "MotorDZ: Fuel Type Filter"
+msgstr "موتور ديزاد: تصفية نوع الوقود"
+
+msgid "Filter engines by fuel type"
+msgstr "تصفية المحركات حسب نوع الوقود"
+
+msgid "MotorDZ: Price Filter"
+msgstr "موتور ديزاد: تصفية السعر"
+
+msgid "Filter engines by price range"
+msgstr "تصفية المحركات حسب نطاق السعر"
+
+msgid "Price Range"
+msgstr "نطاق السعر"
+
+msgid "From"
+msgstr "من"
+
+msgid "To"
+msgstr "إلى"
+
+msgid "DZD"
+msgstr "د.ج"
+
+msgid "MotorDZ: Engine Condition Filter"
+msgstr "موتور ديزاد: تصفية حالة المحرك"
+
+msgid "Filter engines by condition"
+msgstr "تصفية المحركات حسب الحالة"
+
+msgid "MotorDZ: Warranty Filter"
+msgstr "موتور ديزاد: تصفية الضمان"
+
+msgid "Filter engines by warranty duration"
+msgstr "تصفية المحركات حسب مدة الضمان"
+
+msgid "Warranty Period"
+msgstr "فترة الضمان"
+
+msgid "Basic — 6 Months"
+msgstr "الأساسي — 6 أشهر"
+
+msgid "Standard — 12 Months"
+msgstr "القياسي — 12 شهراً"
+
+msgid "Excellent — 18 Months"
+msgstr "الممتاز — 18 شهراً"
+
+msgid "Premium — 24 Months"
+msgstr "الشامل (بريميوم) — 24 شهراً"
+
+msgid "Apply Filters"
+msgstr "تطبيق التصفية"
+
+msgid "Reset Filters"
+msgstr "إعادة ضبط التصفية"
+
+msgid "Displaying engines requires WooCommerce."
+msgstr "يتطلب عرض المحركات إضافة ووكومرس."
+
+msgid "No engines available to display at this time."
+msgstr "لا توجد محركات متاحة للعرض في هذا الوقت."
+
+msgid "Petrol Engines"
+msgstr "محركات البنزين"
+
+msgid "+180 Engines"
+msgstr "+180 محرك"
+
+msgid "Diesel Engines"
+msgstr "محركات الديزل"
+
+msgid "+220 Engines"
+msgstr "+220 محرك"
+
+msgid "Hybrid Engines"
+msgstr "محركات هجينة"
+
+msgid "+45 Engines"
+msgstr "+45 محرك"
+
+msgid "Turbo Engines"
+msgstr "محركات تيربو"
+
+msgid "+90 Engines"
+msgstr "+90 محرك"
+
+msgid "Passenger Car Engines"
+msgstr "محركات سيارات سياحية"
+
+msgid "+300 Engines"
+msgstr "+300 محرك"
+
+msgid "Truck Engines"
+msgstr "محركات شاحنات"
+
+msgid "+80 Engines"
+msgstr "+80 محرك"
+
+msgid "Heavy Machinery Engines"
+msgstr "محركات آليات ثقيلة"
+
+msgid "+35 Engines"
+msgstr "+35 محرك"
+
+msgid "Agricultural Engines"
+msgstr "محركات فلاحية"
+
+msgid "+20 Engines"
+msgstr "+20 محرك"
+
+msgid "Find Your Engine"
+msgstr "ابحث عن محركك"
+
+msgid "Name"
+msgstr "الاسم"
+
+msgid "Car Model"
+msgstr "موديل السيارة"
+
+msgid "e.g., Renault Symbol 2015"
+msgstr "مثال: رينو سامبول 2015"
+
+msgid "Engine Code (Optional)"
+msgstr "كود المحرك (اختياري)"
+
+msgid "Approximate Budget"
+msgstr "الميزانية التقريبية"
+
+msgid "Under 150,000 DZD"
+msgstr "أقل من 150,000 د.ج"
+
+msgid "150,000 - 250,000 DZD"
+msgstr "150,000 - 250,000 د.ج"
+
+msgid "250,000 - 400,000 DZD"
+msgstr "250,000 - 400,000 د.ج"
+
+msgid "Over 400,000 DZD"
+msgstr "أكثر من 400,000 د.ج"
+
+msgid "Additional Details"
+msgstr "تفاصيل إضافية"
+
+msgid "Send Inquiry"
+msgstr "إرسال الاستفسار"
+
+msgid "Blog"
+msgstr "المدونة"
+
+msgid "Latest Articles"
+msgstr "أحدث المقالات"
+
+msgid "No articles found"
+msgstr "لم يتم العثور على مقالات"
+
+msgid "No content has been published yet. Browse our complete engines in the shop."
+msgstr "لم يتم نشر أي محتوى بعد. تصفح محركاتنا الكاملة في المتجر."
+
+msgid "Engine Cart"
+msgstr "سلة المحركات"
+
+msgid "Shopping Cart"
+msgstr "عربة التسوق"
+
+msgid "Review your selected engines and proceed to checkout quickly and securely"
+msgstr "راجع المحركات المحددة وتابع لإتمام الدفع بسرعة وأمان"
+
+msgid "Order Checkout"
+msgstr "إتمام الطلب"
+
+msgid "Shipping & Payment Details"
+msgstr "تفاصيل الشحن والدفع"
+
+msgid "Enter your details to have your complete plug-and-play engine delivered directly to your door with guaranteed quality"
+msgstr "أدخل تفاصيلك ليصلك المحرك الكامل الجاهز للتركيب مباشرة إلى باب منزلك مع ضمان الجودة"
+
+msgid "Fully Tested & Inspected Engines"
+msgstr "محركات مفحوصة ومختبرة بالكامل"
+
+msgid "Pallet Freight Shipping across 58 Wilayas"
+msgstr "شحن عبر لوحات خشبية لكافة 58 ولاية"
+
+msgid "Cash on Delivery upon Engine Inspection"
+msgstr "الدفع عند الاستلام بعد معاينة المحرك"
+
+msgid "Pages:"
+msgstr "الصفحات:"
+
+msgid "Search Results"
+msgstr "نتائج البحث"
+
+msgid "Results for: <span class=\"text-gradient-brand\">%s</span>"
+msgstr "نتائج البحث عن: <span class=\"text-gradient-brand\">%s</span>"
+
+msgid "No results found"
+msgstr "لا توجد نتائج"
+
+msgid "Try searching by engine code or car model, or browse all engines."
+msgstr "جرب البحث بكود المحرك أو موديل السيارة، أو تصفح جميع المحركات."
+
+msgid "Browse All Engines"
+msgstr "تصفح جميع المحركات"
+
+msgid "Search for engine"
+msgstr "البحث عن محرك"
+
+msgid "Search engine: code, brand, or car model…"
+msgstr "ابحث عن المحرك: الكود، العلامة التجارية، أو موديل السيارة..."
+
+msgid "Engine Filters"
+msgstr "تصفية المحركات"
+
+msgid "%1$s • By %2$s"
+msgstr "%1$s • بواسطة %2$s"
+
+msgid "Previous"
+msgstr "السابق"
+
+msgid "Next"
+msgstr "التالي"
+
+msgid "Engine Brands"
+msgstr "علامات المحركات"
+
+msgid "Can't Find Your Engine?"
+msgstr "لم تجد محركك؟"
+
+msgid "We Will Find It"
+msgstr "سنقوم بإيجاده لك"
+
+msgid "Send us your car model and engine code, and our technical team will contact you with the best available complete engine match and pricing."
+msgstr "أرسل لنا موديل سيارتك وكود المحرك، وسيتصل بك فريقنا الفني بأفضل محرك مطابق ومتاح مع تفاصيل السعر."
+
+msgid "Your engine inquiry has been sent successfully! Our team will contact you shortly."
+msgstr "تم إرسال استفسارك بنجاح! سيتصل بك فريقنا قريباً."
+
+msgid "Please fill in all required fields (Name, Phone, Car Model)."
+msgstr "يرجى ملء جميع الحقول المطلوبة (الاسم، الهاتف، موديل السيارة)."
+
+msgid "Could not send inquiry. Please try again or contact us directly."
+msgstr "تعذر إرسال الاستفسار. يرجى المحاولة مرة أخرى أو الاتصال بنا مباشرة."
+
+msgid "Describe your current engine issue or any notes to help us find the perfect match..."
+msgstr "صِف مشكلة محركك الحالية أو أي ملاحظات لمساعدتنا في العثور على المطابقة المثالية..."
+
+msgid "Send Engine Inquiry"
+msgstr "إرسال طلب الاستفسار"
+
+msgid "Browse By"
+msgstr "تصفح حسب"
+
+msgid "Category"
+msgstr "الفئة"
+
+msgid "Select your engine category — petrol or diesel, passenger car or commercial vehicle — and explore all complete in-stock options."
+msgstr "اختر فئة محركك — بنزين أو ديزل، سيارة سياحية أو نفعية — واستكشف جميع الخيارات المتوفرة."
+
+msgid "Most Requested"
+msgstr "الأكثر طلباً"
+
+msgid "Featured"
+msgstr "المميزة"
+
+msgid "View All Engines"
+msgstr "عرض جميع المحركات"
+
+msgid "Add to Favorites"
+msgstr "إضافة للمفضلة"
+
+msgid "Fits:"
+msgstr "يتوافق مع:"
+
+msgid "Order Now"
+msgstr "اطلب الآن"
+
+msgid "Over 500 engines available for immediate delivery"
+msgstr "أكثر من 500 محرك جاهز للتسليم الفوري"
+
+msgid "Factory-grade complete engines — tested, compression-checked & guaranteed. From Renault to Peugeot, Hyundai to Volkswagen, covering over 200 car models."
+msgstr "محركات كاملة بجودة المصنع — مفحوصة ومضمونة. من رينو إلى بيجو، هيونداي إلى فولكس فاجن، تغطي أكثر من 200 موديل."
+
+msgid "Engines Available"
+msgstr "المحركات المتوفرة"
+
+msgid "Car Models Covered"
+msgstr "طرازات السيارات المغطاة"
+
+msgid "Search engine code (K9K) or car model..."
+msgstr "ابحث بكود المحرك (K9K) أو موديل السيارة..."
+
+msgid "Search Engine"
+msgstr "بحث عن المحرك"
+
+msgid "Live Inspection"
+msgstr "فحص حي"
+
+msgid "Compression:"
+msgstr "الضغط:"
+
+msgid "Pre-shipment Engine Test"
+msgstr "اختبار المحرك قبل الشحن"
+
+msgid "Select Your Engine"
+msgstr "اختر محركك"
+
+msgid "Tell us your car model or engine code and we will match the exact complete engine."
+msgstr "أخبرنا بموديل سيارتك أو كود المحرك وسنقوم بمطابقة المحرك الكامل بدقة."
+
+msgid "Confirm Order"
+msgstr "تأكيد الطلب"
+
+msgid "Review specs and price, then confirm your order — Cash on delivery available."
+msgstr "راجع المواصفات والسعر، ثم أكد طلبك — الدفع عند الاستلام متاح."
+
+msgid "Inspect & Package"
+msgstr "الفحص والتغليف"
+
+msgid "We perform a full compression and rotation test, then secure the engine on a wooden pallet."
+msgstr "نقوم بفحص شامل للضغط والدوران، ثم نثبت المحرك بأمان على لوح خشبي."
+
+msgid "Doorstep Delivery"
+msgstr "التوصيل إلى بابك"
+
+msgid "Safe pallet shipping directly to your wilaya within 3 to 7 days, plug-and-play ready."
+msgstr "شحن آمن مباشرة إلى ولايتك في غضون 3 إلى 7 أيام، جاهز للتركيب."
+
+msgid "How To Order"
+msgstr "كيفية الطلب"
+
+msgid "Simple 4-Step Process"
+msgstr "عملية بسيطة من 4 خطوات"
+
+msgid "From selecting your engine to doorstep delivery — 4 clear steps."
+msgstr "من اختيار محركك إلى التوصيل لباب منزلك — 4 خطوات واضحة."
+
+msgid "Palletized shipping to all wilayas — delivery within 3 to 7 days"
+msgstr "شحن عبر لوحات خشبية لجميع الولايات — تسليم خلال 3 إلى 7 أيام"
+
+msgid "Wooden Pallet Packaging"
+msgstr "تغليف على لوحات خشبية"
+
+msgid "Every engine is mounted on a pallet and tightly shrink-wrapped to support heavy weight (80–300 kg) during transit."
+msgstr "يتم تثبيت كل محرك على لوح خشبي وتغليفه بإحكام لدعم الوزن الثقيل (80–300 كجم) أثناء النقل."
+
+msgid "Nationwide Freight Delivery"
+msgstr "توصيل شحن وطني"
+
+msgid "All 58 wilayas covered with a reliable heavy freight logistics network from warehouse directly to your workshop."
+msgstr "تغطية كافة 58 ولاية بشبكة لوجستية موثوقة من المستودع مباشرة إلى ورشتك."
+
+msgid "Insured Transit"
+msgstr "نقل مؤمن بالكامل"
+
+msgid "Engines are fully insured throughout transit — any transport damage is 100% covered by us."
+msgstr "المحركات مؤمنة بالكامل أثناء النقل — أي أضرار نقل نغطيها بنسبة 100%."
+
+msgid "Shipping & Delivery"
+msgstr "الشحن والتوصيل"
+
+msgid "Specialized Freight"
+msgstr "شحن متخصص"
+
+msgid "For Heavy Engines"
+msgstr "للمحركات الثقيلة"
+
+msgid "Free Shipping Threshold"
+msgstr "عتبة الشحن المجاني"
+
+msgid "Shipped Monthly"
+msgstr "يتم شحنه شهرياً"
+
+msgid "Palletized Engine Shipping"
+msgstr "شحن المحركات عبر اللوحات الخشبية"
+
+msgid "Heavy Freight To All Wilayas"
+msgstr "شحن ثقيل لجميع الولايات"
+
+msgid "Car Owner"
+msgstr "مالك سيارة"
+
+msgid "Algiers"
+msgstr "الجزائر العاصمة"
+
+msgid "The Renault K9K engine arrived packaged on a pallet in excellent condition. The workshop installed it without any issue, and it is still running like new 8 months later. Highly recommended."
+msgstr "وصل محرك رينو K9K مغلفاً على لوح خشبي بحالة ممتازة. قام الميكانيكي بتركيبه بدون أي مشاكل، وما زال يعمل كأنه جديد بعد 8 أشهر. أنصح بالتعامل معهم بشدة."
+
+msgid "Master Mechanic"
+msgstr "ميكانيكي محترف"
+
+msgid "Oran"
+msgstr "وهران"
+
+msgid "We have been buying engines from them for our customers for a year. The pre-shipping inspection is real — every engine comes with a compression report. That is what sets them apart."
+msgstr "نحن نشتري المحركات منهم لعملائنا منذ عام. الفحص قبل الشحن حقيقي — كل محرك يأتي مع تقرير ضغط. هذا ما يميزهم."
+
+msgid "Garage Owner"
+msgstr "صاحب ورشة"
+
+msgid "Constantine"
+msgstr "قسنطينة"
+
+msgid "A complete engine at a reasonable price with a 24-month warranty. Delivery took 5 days to Constantine and was well-organized. A smooth purchasing experience."
+msgstr "محرك كامل بسعر معقول مع ضمان 24 شهراً. استغرق التوصيل 5 أيام إلى قسنطينة وكان منظماً جداً. تجربة شراء سلسة."
+
+msgid "Customer Reviews"
+msgstr "آراء الزبائن"
+
+msgid "Proven Performance,"
+msgstr "أداء مثبت،"
+
+msgid "Satisfied Clients"
+msgstr "زبائن راضون"
+
+msgid "Car owners and mechanics across Algeria who chose our complete engines."
+msgstr "أصحاب السيارات والميكانيكيون في جميع أنحاء الجزائر الذين اختاروا محركاتنا الكاملة."
+
+msgid "Verified Buyer"
+msgstr "مشتري مؤكد"
+
+msgid "%d out of 5"
+msgstr "%d من 5"
+
+msgid "Tested Before Shipping"
+msgstr "مفحوص قبل الشحن"
+
+msgid "Compression, leaks & rotation"
+msgstr "الضغط، التسرب، والدوران"
+
+msgid "Real Warranty"
+msgstr "ضمان حقيقي"
+
+msgid "Up to 24 Months"
+msgstr "يصل إلى 24 شهراً"
+
+msgid "Palletized Shipping"
+msgstr "شحن على لوحات خشبية"
+
+msgid "All 58 Wilayas"
+msgstr "كافة 58 ولاية"
+
+msgid "Expert Support"
+msgstr "دعم فني متخصص"
+
+msgid "Before & After Purchase"
+msgstr "قبل وبعد الشراء"
+
+msgid "All engines come with a written warranty covering manufacturing defects. Warranty does not cover damage caused by misuse or failure to perform oil changes on schedule."
+msgstr "جميع المحركات تأتي بضمان كتابي يغطي عيوب التصنيع. لا يغطي الضمان الأضرار الناجمة عن سوء الاستخدام أو عدم تغيير الزيت في موعده."
+
+msgid "Coverage Built For"
+msgstr "تغطية مصممة"
+
+msgid "Every Engine"
+msgstr "لكل محرك"
+
+msgid "Warranty duration depends on engine condition — the newer the engine, the longer the coverage."
+msgstr "تعتمد مدة الضمان على حالة المحرك — كلما كان أحدث، طالت التغطية."
+
+msgid "Months"
+msgstr "أشهر"
+
+msgid "Every engine undergoes compression, leak, and rotation testing before leaving our warehouse — no surprises after installation."
+msgstr "يخضع كل محرك لاختبارات الضغط والتسرب والدوران قبل مغادرة المستودع — لا مفاجآت بعد التركيب."
+
+msgid "6 to 24 months warranty depending on engine condition, covering manufacturing defects with after-sales technical support."
+msgstr "ضمان 6 إلى 24 شهراً حسب حالة المحرك، يغطي عيوب التصنيع مع دعم فني ما بعد البيع."
+
+msgid "Specialized Pallet Freight"
+msgstr "شحن متخصص عبر اللوحات الخشبية"
+
+msgid "Engines weighing 80 to 300 kg are secured on wooden pallets and safely shipped nationwide."
+msgstr "المحركات التي تزن من 80 إلى 300 كجم تُثبَّت على لوحات خشبية وتُشحن بأمان على المستوى الوطني."
+
+msgid "Expert Technical Support"
+msgstr "دعم فني خبير"
+
+msgid "Our technical team helps you identify the exact matching engine for your car — before ordering and after delivery."
+msgstr "يساعدك فريقنا الفني في تحديد المحرك المطابق تماماً لسيارتك — قبل الطلب وبعد الاستلام."
+
+msgid "Why MotorDZ"
+msgstr "لماذا موتور ديزاد"
+
+msgid "Complete Engines,"
+msgstr "محركات كاملة،"
+
+msgid "Total Confidence"
+msgstr "ثقة تامة"
+
+msgid "We don't sell individual spare parts — we sell complete plug-and-play engines, each inspected, documented, and guaranteed."
+msgstr "نحن لا نبيع قطع غيار فردية — نبيع محركات كاملة جاهزة للتركيب، مفحوصة وموثقة ومضمونة."
+
+msgid "Engine Catalog"
+msgstr "كتالوج المحركات"
+
+msgid "Tested & guaranteed complete engines — ready to mount. Use filters to find the compatible match for your vehicle."
+msgstr "محركات كاملة مفحوصة ومضمونة — جاهزة للتركيب. استخدم التصفية للعثور على المطابقة لمركبتك."
+
+msgid "Search Filters"
+msgstr "أدوات التصفية"
+
+msgid "Try adjusting your filters or contact us so we can find your required engine."
+msgstr "جرب تعديل التصفية أو اتصل بنا لنتمكن من العثور على محركك المطلوب."
+
+msgid "Engine Image"
+msgstr "صورة المحرك"
+
+msgid "Sale"
+msgstr "تخفيض"
+
+msgid "%s Months Warranty — %s"
+msgstr "ضمان %s أشهر — %s"
+
+msgid "Contact us to confirm compatibility"
+msgstr "اتصل بنا لتأكيد التوافق"
+
+msgid "View Details"
+msgstr "عرض التفاصيل"
+
+msgid "Hello, I am interested in %1$s priced at %2$s"
+msgstr "مرحباً، أنا مهتم بـ %1$s بسعر %2$s"
+
+msgid "Delivery 3-7 days"
+msgstr "التسليم 3-7 أيام"
+
+msgid "Instant Shipping"
+msgstr "شحن فوري"
+
+msgid "Out of Stock"
+msgstr "نفدت الكمية"
+
+msgid "Previous Image"
+msgstr "الصورة السابقة"
+
+msgid "Next Image"
+msgstr "الصورة التالية"
+
+msgid "Zoom Image"
+msgstr "تكبير الصورة"
+
+msgid "Saved %s"
+msgstr "تم حفظ %s"
+
+msgid "Warranty %s Months"
+msgstr "ضمان %s أشهر"
+
+msgid "Cash on Delivery"
+msgstr "الدفع عند الاستلام"
+
+msgid "Contact via WhatsApp"
+msgstr "التواصل عبر واتساب"
+
+msgid "Payment Methods:"
+msgstr "طرق الدفع:"
+
+msgid "Full Specifications"
+msgstr "المواصفات الكاملة"
+
+msgid "Compatibility"
+msgstr "التوافق"
+
+msgid "Description & Shipping"
+msgstr "الوصف والشحن"
+
+msgid "Reviews"
+msgstr "التقييمات"
+
+msgid "Detailed specifications have not been added for this engine yet. Contact us to receive the complete spec sheet."
+msgstr "لم تتم إضافة المواصفات التفصيلية لهذا المحرك بعد. اتصل بنا لاستلام ورقة المواصفات الكاملة."
+
+msgid "This complete engine fits the following car models:"
+msgstr "يتوافق هذا المحرك الكامل مع موديلات السيارات التالية:"
+
+msgid "Not sure about compatibility? Send us your VIN (chassis number) and we will verify before you buy."
+msgstr "لست متأكداً من التوافق؟ أرسل لنا رقم الهيكل (VIN) وسنتحقق قبل الشراء."
+
+msgid "Contact us with your car model to confirm compatibility for this engine."
+msgstr "اتصل بنا بموديل سيارتك لتأكيد التوافق لهذا المحرك."
+
+msgid "Shipping & Packaging"
+msgstr "الشحن والتغليف"
+
+
+msgid "Change Language"
+msgstr "تغيير اللغة"
+
+msgid "Petrol"
+msgstr "بنزين"
+
+msgid "Diesel"
+msgstr "ديزل"
+
+msgid "Hybrid"
+msgstr "هجين"
+
+msgid "Brand New"
+msgstr "جديد"
+
+msgid "Rebuilt"
+msgstr "مُعاد تصنيعه"
+
+msgid "Tested Used"
+msgstr "مستعمل مُختبَر"
+
+msgid "CIB / Edahabia"
+msgstr "CIB / الذهبية"
+
+msgid "Basic"
+msgstr "أساسي"
+
+msgid "Standard"
+msgstr "قياسي"
+
+msgid "Excellent"
+msgstr "ممتاز"
+
+msgid "Premium"
+msgstr "بريميوم"
+
+msgid "Tested used engines with operational defect warranty"
+msgstr "محركات مستعملة مفحوصة بضمان ضد عيوب التشغيل"
+
+msgid "Rebuilt engines with OEM parts & full inspection"
+msgstr "محركات مُعاد تصنيعها بقطع أصلية وفحص كامل"
+
+msgid "Professionally remanufactured engines with extended coverage"
+msgstr "محركات مُعاد تصنيعها احترافياً مع تغطية ممتدة"
+
+msgid "Factory-fresh complete engines with maximum coverage"
+msgstr "محركات كاملة جديدة من المصنع مع أقصى تغطية"
+
+#: inc/engine-meta-box.php
+msgid "Cast Iron"
+msgstr "حديد الزهر"
+
+#: inc/engine-meta-box.php
+msgid "Aluminum"
+msgstr "ألمنيوم"
+
+#: inc/engine-meta-box.php
+msgid "Direct Injection"
+msgstr "حقن مباشر"
+
+#: inc/engine-meta-box.php
+msgid "Indirect Injection"
+msgstr "حقن غير مباشر"
+
+#: inc/engine-meta-box.php
+msgid "Carburetor"
+msgstr "مكربن"
+
+#: functions.php
+msgid "Pay in cash upon engine inspection & delivery."
+msgstr "ادفع نقداً عند فحص المحرك والتسليم."
+
+msgid "On Backorder"
+msgstr "بالطلب المسبق"
+
+# Warranty tier labels shown beside the duration on the engine card and the
+# single-product page. Kept as contextual entries because the same words also
+# appear as standalone customizer labels with the same translation; the theme
+# reads them via _x( ..., 'Warranty Tier' ).
+msgctxt "Warranty Tier"
+msgid "Basic"
+msgstr "أساسي"
+
+msgctxt "Warranty Tier"
+msgid "Standard"
+msgstr "قياسي"
+
+msgctxt "Warranty Tier"
+msgid "Excellent"
+msgstr "ممتاز"
+
+msgctxt "Warranty Tier"
+msgid "Premium"
+msgstr "بريميوم"
+
+# Shown in the empty "no matching engines" state, which is the only way back
+# when a filter combination returns nothing: one button reopens the filter
+# drawer, the other clears every active filter.
+msgid "Adjust Filters"
+msgstr "تعديل التصفية"
+
+msgid "Clear All Filters"
+msgstr "مسح كل عوامل التصفية"
+
+# Phone-first order flow. Checkout collects no email address — almost nobody in
+# this market shops with one — so no order confirmation is ever sent and the
+# shop calls the customer instead. These strings carry that: the thank-you page
+# is the only confirmation the customer receives, and the admin column is how
+# the owner finds the number to dial.
+msgid "No phone number"
+msgstr "لا يوجد رقم هاتف"
+
+msgid "We will call you to confirm your order"
+msgstr "سنتصل بك لتأكيد طلبك"
+
+msgid "One of our team will telephone you shortly to confirm the engine, the delivery address and the total before we dispatch. Please keep your phone nearby."
+msgstr "سيتصل بك أحد أفراد فريقنا قريبًا لتأكيد المحرك وعنوان التوصيل والمبلغ الإجمالي قبل الشحن. يُرجى إبقاء هاتفك في متناول يدك."
+
+msgid "We will call:"
+msgstr "سنتصل على:"
+
+msgid "Is this number wrong? Contact us with your order reference and we will correct it."
+msgstr "هل الرقم غير صحيح؟ اتصل بنا مع ذكر مرجع طلبك وسنقوم بتصحيحه."
